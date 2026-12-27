@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 948 382" width="948" height="382" role="img" aria-labelledby="title description">
+  <title id="title">Three tilings and their area fractions</title>
+  <desc id="description">A square split into five congruent vertical strips. A square split along a diagonal, with an altitude dividing one half into quarters. A parallelogram with vertices (0,0), (1,0), (0,2), and (-1,2), divided along its vertical diagonal. The altitude to (4/5,2/5) divides the right half into one tenth and two fifths of the whole.</desc>
+  <rect width="948" height="382" rx="18" fill="#f9faf7"/>
+  <g stroke="#193c48" stroke-width="2.8" stroke-linejoin="round" stroke-linecap="round">
+    <g transform="translate(36 30)">
+      <rect width="250" height="250" fill="#a7ced9" stroke="none"/>
+      <path d="M50 0H100V250H50Z M150 0H200V250H150Z" fill="#d7e9eb" stroke="none"/>
+      <path d="M0 0H250V250H0Z M50 0V250 M100 0V250 M150 0V250 M200 0V250" fill="none"/>
+    </g>
+    <g transform="translate(349 30)">
+      <rect width="250" height="250" fill="#a7ced9" stroke="none"/>
+      <path d="M0 0H250L125 125Z" fill="#f4c789" stroke="none"/>
+      <path d="M250 0V250L125 125Z" fill="#8cc9b7" stroke="none"/>
+      <path d="M0 0H250V250H0Z M0 0L250 250 M125 125L250 0" fill="none"/>
+      <path d="M117 117L125 109L133 117" fill="none" stroke-width="1.9"/>
+    </g>
+    <g transform="translate(787 280) scale(1 -1)">
+      <path d="M0 0H125L0 250H-125Z" fill="#a7ced9" stroke="none"/>
+      <path d="M0 0H125L100 50Z" fill="#f4c789" stroke="none"/>
+      <path d="M0 0L100 50L0 250Z" fill="#8cc9b7" stroke="none"/>
+      <path d="M0 0H125L0 250H-125Z M0 0V250 M0 0L100 50" fill="none"/>
+      <path d="M90 45L85 55L95 60" fill="none" stroke-width="1.9"/>
+    </g>
+  </g>
+  <g text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" fill="#193c48">
+    <g font-size="20" font-weight="500">
+      <text x="161" y="316">Congruent strips</text>
+      <text x="474" y="316">Square</text>
+      <text x="787" y="316">Parallelogram</text>
+    </g>
+    <g font-size="26" font-weight="600">
+      <text x="161" y="352">5 × 1/5</text>
+      <text x="474" y="352">1/4 + 1/4 + 1/2</text>
+      <text x="787" y="352">1/10 + 2/5 + 1/2</text>
+    </g>
+  </g>
+</svg>
