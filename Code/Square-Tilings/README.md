@@ -16,3 +16,17 @@ Run `python -B seams.py` for [the enumeration of straight bars](../../Paper/Odd-
 * In a $15\times15$ square, 32 arrangements of 75 such bars avoid both through seams and four-way junctions. Their orbit sizes are 4, 4, 8, 8 and 8.
 
 The lower bound of 75 for general odd congruent convex tilings with both restrictions is proved in the chapter. The enumeration addresses the equality drawings.
+
+## Turns and erasures
+
+Run these commands in this directory. Neither computation needs a stored list of drawings.
+
+~~~text
+python -B turn_graph.py --quick
+python -B turn_graph.py
+python -B recovery.py --lists
+~~~
+
+The first command constructs the graphs. The second includes the full distance calculation for [Twenty turns apart](../../Paper/Odd-Squares/Turn-Graph.md). Vertices are tilings. A turn that leaves a tiling fixed does not give a graph edge.
+
+The last command checks single losses in all 37,160 bar tilings and the [sharp list sizes](../../Paper/Odd-Squares/Recovery-Lists.md) at 27 pieces for zero to five erasures. See [the recovery theorem](../../Paper/Odd-Squares/Recovery.md) for the role of the unknown square.

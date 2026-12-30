@@ -17,6 +17,7 @@ Throughout, tiles cover the frame and have disjoint interiors. Reflections, part
 7. [Odd tilings with centrally symmetric fillers](Central-Fillers/README.md). The sharp angle grid, the first counterexamples, a $120^\circ$ sufficient condition and [up to six separated interior holes](Central-Fillers/holes.md).
 8. [Integer polynomials in the areas of similar tiles](Area-Polynomials/README.md). The cost of choosing one formula for every tiling. Compare [individual lists](Area-Polynomials/02-degrees.md), [uniform degrees](Area-Polynomials/09-uniform.md) and [four targets by hand](Area-Polynomials/10-four-by-hand.md).
 9. [How many pairs of congruent rectangles can be merged?](Rectangle-Pairing/README.md) Positive density away from the domino ratio and matching bounds in the exceptional case.
+10. [One regular polygon in a tiling of a rectangle](One-Regular-Polygon/README.md). Which regular polygon can share the frame with an odd number of congruent convex pieces? Includes the angle computations, the large-order exclusion and bounds with extra rectangles.
 
 ## Three basic theorems
 

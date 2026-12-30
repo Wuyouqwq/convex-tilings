@@ -2,15 +2,27 @@
 
 The tiles are closed regions bounded by finite simple polygonal curves. Their interiors are disjoint and their union is the specified rectangle. Reflections, point contacts, partial edge contacts, reflex vertices and T-junctions are allowed. Coordinates are real. Adjacent collinear sides are merged into a single **edge** before any common subdivision is made.
 
-## Strip results and a proposed extension
+## Five or seven copies
 
-* **Five copies.** The following statement is proposed in the general nonconvex case. Every dissection of the unit square into five congruent tiles consists of five parallel rectangles of width $1/5$. Read [the common lemmas](Foundations.md), [the exclusion of nonorthogonal tiles](Five.md) and [the orthogonal argument](Orthogonal.md).
-* **Seven orthogonal copies.** Every such dissection into seven congruent orthogonal polygons consists of seven parallel rectangles of width $1/7$. See [the orthogonal argument](Orthogonal.md) and [the seven-copy conclusion](Seven.md).
-* **Seven nonorthogonal copies.** The [reduction to four angle lists](Seven-Angles.md) also rules out three or more entire walls. Elimination of the remaining cases is outside this collection.
+In the unit square the proposed conclusion for $p=5,7$ is that the tiles must be parallel rectangular strips of width $1/p$. **The arguments for arbitrary simple polygons are research proofs under review.** The [convex case](../../Paper/Odd-Congruent-Tilings/odd-rigidity.md) is independent of them and works for every odd prime.
 
-An orthogonal polygon has all its sides parallel to two mutually perpendicular lines. In a strip dissection the strips are unique up to square symmetries and relabelling.
+Start with [boundary geometry, the length obstruction and cancellation of angles](Foundations.md). An entire wall is one supplied by a single edge. An orthogonal polygon has edges in two perpendicular directions.
 
-For convex tiles, the [odd rectangle theorem](../../Paper/Odd-Congruent-Tilings/odd-rigidity.md) settles both counts. See [scope and corrections](../../Guide/Scope-and-corrections.md) for the distinction between these cases.
+| Hypothesis | Proof |
+|---|---|
+| Five or seven orthogonal copies | [Total sections and two-piece walls](Orthogonal.md), followed at seven by [the box-corner cases](Seven.md). [Real sections](Real-Sections.md) gives a second approach at five. |
+| Five nonorthogonal copies | [Four paths and the marking argument](Five.md). |
+| Seven nonorthogonal copies | The three steps below. |
+
+### Where the proof at seven branches
+
+1. [Angle cancellation](Seven-Angles.md) gives four possible lists. The [common reduction](Seven-Frontier.md) deals with [entire walls](Seven-Frontier-Walls.md) and [direction labels](Seven-Frontier-Labels.md). It leaves a list of $60^\circ,90^\circ,90^\circ,120^\circ$ and either one or two all-convex interior junctions.
+2. With **one** such junction, [the six rows](Seven-Single.md) lead to [rank](Seven-Single-Rank.md), [parity](Seven-Single-Parity.md) and [endpoints](Seven-Single-Ends.md). There is also a [proof using weights modulo seven](Seven-Single-Flow.md).
+3. With **two**, [the four rows](Seven-Double.md) lead to [moment equations](Seven-Double-Moments.md) and [a final comparison on the four walls](Seven-Double-Walls.md).
+
+The last two steps treat disjoint cases. Neither uses an enumeration of tilings. The [scope guide](../../Guide/Scope-and-corrections.md) distinguishes these arguments from stronger questions about individual proof steps.
+
+[Section denominators](Section-Denominators.md) gives a general bound from the placement matrices. [A band of two congruent tiles](Two-Tile-Bands.md) gives a separate restriction on what can be placed next to it.
 
 ## Further restrictions
 

@@ -27,3 +27,7 @@ A **frame** is the boundary of the region being tiled. A list of frame angles in
 ## Reading the proofs
 
 Each paper distinguishes direct arguments from classifications that require a finite case analysis. A reduction gives the hypotheses and the remaining test. Tables identified as depending on a classification or an enumeration give its conclusions and scope, without claiming that the displayed argument alone verifies every case. A locally compatible list of angles or lengths does not establish a tiling. The coordinate constructions provide positive examples independently of the larger exclusion tables.
+
+## Simultaneous closure
+
+If the fivefold and ninefold changes of angle close every piece, can the original tiling have an oblique edge? [Yes](Five-and-Nine.md). Six oblique directions are necessary and sufficient. The smallest number of pieces is between eight and thirteen. See [the exact checks and constructions](../../Code/Five-and-Nine/README.md).

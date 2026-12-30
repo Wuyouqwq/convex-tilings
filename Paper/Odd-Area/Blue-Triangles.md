@@ -106,3 +106,5 @@ For side $d$ the progression runs from $2d^2+3d$ to $8d^2$ by threes. At $d=1$ w
 The prime counts are exactly the primes congruent to $5\bmod6$ **except 11 and 41**. Indeed $3\mid d$ gives only multiples of three. Otherwise $B\equiv2\pmod3$. For $d=1,2,4$ the progressions cover the numbers in this class in $[5,8],[14,32],[44,128]$. Starting at $d=4$, the next admissible side is at most $d+2$ and $2(d+2)^2+3(d+2)\le8d^2$. The remaining gaps contain only $11,35,38,41$ in this class.
 
 [Drawing and numerical checks](../../Code/Examples/blue_triangles.py) · [Construction](../../Results/Topics/G0027.md) · [Counting](../../Results/Topics/G0028.md)
+
+For the minimum with an [unrestricted blue prototype](Blue-Minimum.md) one must also rule out quadrilaterals and pentagons. The [angle problem](Blue-Angles.md) instead lets the blue pieces have different shapes and sizes.

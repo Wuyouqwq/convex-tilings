@@ -78,3 +78,5 @@ Three times the last factor is $(3x-8y)^2+5y^2$. Apply the edge test to the leng
 Finally a single real linear test has the form $\sum\ell(A\cdot E+B\cdot G)=0$. At $\pm30^\circ$ the two difference vectors are horizontal with the same values for both signs. At $\pm60^\circ$ they are vertical and change sign. By continuity the scalar vanishes somewhere in $[30^\circ,60^\circ]$ or $[-60^\circ,-30^\circ]$. A cut in that direction passes the proposed test.
 
 [Polygon constraints](README.md) · [Third moment](Third-Moment.md) · [Record G0103](../../Results/Topics/G0103.md)
+
+The [fivefold and ninefold tests](Five-and-Nine.md) give a different answer when the multipliers are four apart.

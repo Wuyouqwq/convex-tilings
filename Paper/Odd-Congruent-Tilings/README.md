@@ -65,3 +65,7 @@ These variable-frame conclusions leave open the general problem of recognizing w
 ## Two changes of frame
 
 Fix [the sixty-degree kite](kite.md) and let the convex frame vary. All possible frames can be listed, including the exceptional ones outside the triangular grid family. Alternatively, fix only the number of frame sides. For [any convex triangle or quadrilateral](../../Proofs/Polygon-Constraints/All-Quadrilaterals.md), the full argument excluding a congruent convex pentagon now applies without a parallel-side hypothesis.
+
+## How many copies of a given quadrilateral?
+
+For a convex quadrilateral **without parallel sides**, [the orders through forty](ten-tiles.md) distinguish the equal-arm, three-rotation and Reid families. The proof combines the classification above with a [ten-copy argument](ten-rotation.md) and an [exact finite search](../../Code/Ten-Tiles/README.md). The unrestricted order problem remains open.

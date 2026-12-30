@@ -46,7 +46,7 @@ In [Truncations, §5](../Proofs/Polygon-Constraints/Truncations.md), the four-sc
 
 The [small-count arguments](../Proofs/Small-Counts/README.md) allow simple polygons with reflex angles. For five copies the proposed conclusion is five parallel rectangular strips of width $1/5$ in a unit square ([T260043](../Results/Topics/G0137.md#t260043)). The [nonorthogonal argument](../Proofs/Small-Counts/Five.md) and [orthogonal argument](../Proofs/Small-Counts/Orthogonal.md) should be checked separately. The general five-copy statement remains a proposed theorem. For convex tiles the independent odd-congruence theorem [T000001](../Results/Topics/G0001.md#t000001) applies.
 
-For seven congruent **orthogonal** polygons the [seven-copy argument](../Proofs/Small-Counts/Seven.md) gives seven strips of width $1/7$ ([T260067](../Results/Topics/G0139.md#t260067), [T260068](../Results/Topics/G0139.md#t260068)). For nonorthogonal polygons the [angle reduction](../Proofs/Small-Counts/Seven-Angles.md) leaves four lists. The claim for arbitrary simple polygons ([T260059](../Results/Topics/G0139.md#t260059)) remains a proposed extension.
+At seven, [orthogonal tiles](../Proofs/Small-Counts/Seven.md) give seven strips of width $1/7$ ([T260067](../Results/Topics/G0139.md#t260067), [T260068](../Results/Topics/G0139.md#t260068)). For nonorthogonal polygons the [four lists](../Proofs/Small-Counts/Seven-Angles.md) are only the beginning. The [common reduction](../Proofs/Small-Counts/Seven-Frontier.md) is followed by proofs for [one](../Proofs/Small-Counts/Seven-Single.md) and [two](../Proofs/Small-Counts/Seven-Double.md) all-convex interior junctions. The full argument for [T260059](../Results/Topics/G0139.md#t260059) is available for scrutiny. We retain the proposed status of the general theorem. The unfinished alternative arguments in [Q260007](../Results/Topics/G0140.md#q260007) and [Q260008](../Results/Topics/G0141.md#q260008) are not steps of this proof.
 
 ## A seven-piece counterexample
 
@@ -92,7 +92,7 @@ Closing up after a change of direction is weaker than balancing lengths on each 
 
 The proof chooses the smallest admissible denominator before matching lengths. Section 8 also gives the limiting argument if one prefers to choose the multiplier after solving the angle equations. [Neighboring odd multipliers](../Proofs/Polygon-Constraints/Adjacent-Multipliers.md) require two closure conditions on every piece.
 
-For **centrally symmetric** fillers, the [six-hole proof](../Paper/Central-Fillers/holes.md) assumes positive separation between holes and from the frame. The [two-hole argument permitting contact](../Paper/Central-Fillers/touching.md) is a proposed extension awaiting independent verification. No step of the separated case uses this extension.
+For **centrally symmetric** fillers, the [six-hole proof](../Paper/Central-Fillers/holes.md) assumes positive separation between holes and from the frame. The proof for [two interior holes](../Paper/Central-Fillers/touching.md) allows them to meet one another. A different [winding and perimeter argument](../Paper/Central-Fillers/contact-perimeters.md) allows contact with the frame in a square, or in a rectangle satisfying the stated separator condition. The case of a general nonsquare rectangle with boundary contact remains open.
 
 ## Degrees of polynomials in the area shares
 
@@ -115,3 +115,14 @@ For a finite tiling of a nonrectangular parallelogram by similar convex pieces o
 The computer-assisted proof uses [programs](../Code/Dyadic-Areas/README.md) for the angle, acute and seven branches. Their scope does not extend to the pentagon enumerations in the first section of this guide. The separate [proof by hand](../Paper/Dyadic-Areas/Hand/README.md) gives the local comparisons and finite case analyses explicitly. Neither route has undergone an independent check of the entire argument.
 
 **Index correction in the [hand proof, Chapter 5, Appendix A](../Paper/Dyadic-Areas/Hand/05A.md), §A.2.** In the row of order minus one, compare the entries of $G$ with the second number $\delta/\ell$. The entries immediately too large are the **third and fourth**, $1/\ell$ and $\ell/S$, together with $1/(1+w)$. Indeed $\delta<1<D=\ell^2/S$ and $\ell-\delta(1+w)=(1-\delta)w>0$ on the positive axis. The first two entries, $1/R$ and $h/S$, require the subsequent degree and monotonicity arguments.
+
+## One regular polygon and several triangles
+
+The [single-polygon theorem](../Paper/One-Regular-Polygon/README.md) has exactly one distinguished piece. The proof for odd orders uses [two finite reductions](../Code/README.md). In the pentagon argument with an equilateral filler, counting only acute tile angles can miss an endpoint. In [the case of two nonobtuse angles](../Paper/One-Regular-Polygon/triangle-two-angles.md), $2y=60+a$ permits a pair of $Y$ angles to be paid for by one filler angle $H$ and one acute angle $A$. The count there charges one point to each, so the required two points are still available. See [D250095](../Results/Topics/G0095.md#d250095).
+
+For the [blue minimum](../Paper/Odd-Area/Blue-Minimum.md) in a square, exactly three equilateral fillers imply at least five congruent blue pieces regardless of parity. For an arbitrary positive number of equilateral fillers the minimum of eight pieces in all requires an odd number of blue pieces. The [record check](../Code/Blue-Triangles/README.md) verifies the saved face data. Establishing search coverage also requires the geometric reduction and the full enumeration.
+
+## Two finite counts
+
+* **Turns of a square.** The graph on 37,160 bar tilings has **206,956** edges. Counting each of the 1,406 drawings admitting a turn to itself once in its own neighbor set and halving the degree sum gives 207,659. These self-neighbors must be removed. See [the count by square size](../Paper/Odd-Squares/Turn-Graph.md).
+* **Quadrilateral orders.** The [spectrum through forty](../Paper/Odd-Congruent-Tilings/ten-tiles.md) assumes the upstream classification of quadrilaterals without parallel sides. The two exceptional parameters in the [ten-tile rotation argument](../Paper/Odd-Congruent-Tilings/ten-rotation.md) now have coordinate proofs. The new [frame enumeration](../Code/Ten-Tiles/README.md) bypasses [D310081](../Results/Topics/G0155.md#d310081). It does not certify that earlier pairing argument, nor does it decide the unrestricted spectrum.

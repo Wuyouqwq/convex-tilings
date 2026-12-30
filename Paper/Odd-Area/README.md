@@ -35,3 +35,9 @@ For a fixed regular hexagon, [one trapezoid works for both four and six copies](
 * **Arithmetic.** For similar targets with rectangular fillers, the [ring test](Ring.md) treats arbitrary real area shares. The converse question of writing $1/2$ as a polynomial leads to [exact degrees](../Area-Polynomials/README.md).
 * **Symmetry.** For congruent targets the [centrally symmetric case](../Central-Fillers/README.md) gives an angle threshold and constructions. In the [triple-angle proof](triple-angle.md) minimality of one denominator now lets us use a single matching of lengths. Compare [five and seven together](../../Proofs/Polygon-Constraints/Adjacent-Multipliers.md).
 * **Counts.** The [blue triangles](Blue-Triangles.md) give every count for a fixed unit base with equilateral fillers. With [one regular hexagon in a prescribed rectangle](hexagon-counts.md) we may choose the similar prototile. Requiring the hexagon to be [strictly inside](hexagon-interior.md) changes the answer.
+
+## A single exceptional piece
+
+A regular hexagon can be surrounded by four congruent right triangles. Which regular polygons can be surrounded by an **odd** number of congruent convex pieces? [Only a square](../One-Regular-Polygon/README.md). For odd orders this requires a different argument from the one above.
+
+Several equilateral fillers change the answer. In a square, [five blue pieces and three equilateral triangles](Blue-Minimum.md) give the unique minimum with an odd number of congruent blue pieces of arbitrary convex shape. If we give up congruence, [an angle count](Blue-Angles.md) explains the special role of $150^\circ$.

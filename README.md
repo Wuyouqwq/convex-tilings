@@ -1,6 +1,6 @@
 # Convex Tilings
 
-**You Wu** · [English](#english) · [中文](#中文) · [Papers](Paper/README.md) · [Proofs](Proofs/README.md) · [Results](Results/README.md) · [Code](Code/README.md) · [BibTeX](citation.bib)
+**You Wu** · [English](#english) · [中文](#中文) · [中文单页](README.zh-CN.md) · [100 results](Guide/Main-Theorems.md) · [Papers](Paper/README.md) · [Proofs](Proofs/README.md) · [Results](Results/README.md) · [Code](Code/README.md) · [BibTeX](citation.bib)
 
 ## English
 
@@ -33,6 +33,15 @@ For rational shares the last statement forces an even denominator in lowest term
 | [Why does the degree jump from 8 to 2888?](Paper/Area-Polynomials/README.md) | For five similar convex nonrectangles and rectangular fillers, normalize by the total area of the five. Express $1/2$ as an integer polynomial in their shares. Choosing a polynomial for each list costs degree eight in the worst case. One formula for every list requires degree 2888. |
 | [How many pairs of rectangles can be merged?](Paper/Rectangle-Pairing/README.md) | At each fixed aspect ratio except $2:1$, a positive fraction of congruent rectangles can be paired into mutually congruent rectangles. For dominoes in an $L\times L$ square, the minimum over tilings of the maximum number of such disjoint pairs is $\Theta(L\log L)$. |
 
+### What if one piece is different?
+
+A regular hexagon and four congruent right triangles fit together in a rectangle. Can a regular polygon do the same with an **odd** number of congruent convex pieces? [Only a square can](Paper/One-Regular-Polygon/README.md), and every other piece must then be a rectangle parallel to the frame. The proof handles all odd orders at once from five onward. An equilateral triangle needs a [separate argument](Paper/One-Regular-Polygon/triangle-case.md).
+
+What changes if several pieces are exceptional?
+
+* In a square, [two centrally symmetric fillers](Paper/Central-Fillers/contact-perimeters.md) may touch one another and the walls. If the remaining pieces are congruent and odd in number, every piece is still a rectangle parallel to the frame.
+* With an odd number of congruent convex blue pieces and one or more equilateral fillers, [eight pieces suffice and are necessary](Paper/Odd-Area/Blue-Minimum.md). Equality forces five $15^\circ,15^\circ,150^\circ$ triangles and three equilateral fillers. [The angle problem](Paper/Odd-Area/Blue-Angles.md) explains why $150^\circ$ also occurs without congruence.
+
 ### Further results
 
 - **Which shapes tile a square?** Up to similarity the [closure of the prototile space](Paper/Odd-Congruent-Tilings/closure.md) consists of a sphere, an arc attached at two points and an isolated quadrilateral. That last tile, due to Reid, [first tiles a square in 126 copies](Paper/Odd-Congruent-Tilings/reid.md).
@@ -52,9 +61,13 @@ Each tiling has 27 centers. Knowing **where the centers are** recovers the entir
 
 With [missing or misplaced centers](Paper/Odd-Squares/Errors.md), the smallest prime factor of the tile count determines how much information can be lost. A different threshold arises when we forbid both through seams and four-way junctions. The [least odd count greater than one is 75](Paper/Odd-Squares/Seams.md).
 
+Of the 37,160 tilings of a $9\times9$ square by $1\times3$ bars, [one pair is twenty turns apart](Paper/Odd-Squares/Turn-Graph.md). There are 4,263,837,488 shortest paths between them. If five centers are erased and the square is unknown, [at most eight originals](Paper/Odd-Squares/Recovery-Lists.md) fit the data, even allowing other nonstrip shapes at the same count.
+
+For two other questions about counts, see [quadrilaterals without parallel sides through forty copies](Paper/Odd-Congruent-Tilings/ten-tiles.md) and [the exact multipliers for two oblique square drawings](Proofs/Polygon-Constraints/Five-Nine-Other-Frequencies.md). The [five- and seven-piece arguments](Proofs/Small-Counts/README.md) for arbitrary simple polygons are proposed proofs under review.
+
 ### Reading and verification
 
-[Nine papers](Paper/README.md) give extended proofs. [Seven groups of proofs](Proofs/README.md) cover individual questions. The [catalogue](Results/README.md) has 14 overlapping subject guides and 308 topics. It records 7,118 statements and examples, 4,130 proof ideas and intermediate steps, and 377 questions and verification tasks. Some questions have answers. A catalogue entry may state a conditional result or describe a calculation whose certificates still need checking.
+Start with [a hundred selected results](Guide/Main-Theorems.md) for direct links to arguments and computations. [Ten papers](Paper/README.md) give extended proofs. [Seven groups of proofs](Proofs/README.md) cover individual questions. The [catalogue](Results/README.md) has 14 overlapping subject guides and 308 topics. It records 7,118 statements and examples, 4,130 proof ideas and intermediate steps, and 377 questions and verification tasks. Some questions have answers. A catalogue entry may state a conditional result or describe a calculation whose certificates still need checking.
 
 The [programs](Code/README.md) reproduce specific constructions and exclusions, including [shorter checks for the dyadic bound](Paper/Dyadic-Areas/reductions.md). The [scope notes and corrections](Guide/Scope-and-corrections.md) identify outstanding dependencies. These are research manuscripts. The longer arguments have not all been checked independently. AI tools assisted in the research, preparation of the English text and verification code.
 
@@ -89,6 +102,15 @@ For prior and related work see the [references](Paper/Odd-Congruent-Tilings/refe
 | [次数为何从 8 跳到 2888？](Paper/Area-Polynomials/README.md) | 五块相似非矩形凸砖与矩形补片铺满矩形。用五块砖各自占五砖总面积的份额，以整系数多项式表示 $1/2$。逐图选公式，最坏只需八次。要用同一公式覆盖所有图，最低为 2888 次。 |
 | [全等矩形能配出多少对？](Paper/Rectangle-Pairing/README.md) | 选互不重复的砖对，每对合成矩形，各对合成的矩形全等。固定砖的长短比，除 $2:1$ 外总能配出正比例。用 $2\times1$ 骨牌铺边长 $L$ 的正方形，最坏铺法下能配出的最多对数为 $\Theta(L\log L)$。 |
 
+### 单独放一枚正多边形
+
+一枚正六边形和四个全等直角三角形恰好能拼成矩形。如果要求其余的全等凸片有奇数块，哪种正多边形还能做到？[只有正方形](Paper/One-Regular-Polygon/README.md)，而且每块都得是与外框同向的矩形。五边以上的奇数边情形可以一起处理，[正三角形](Paper/One-Regular-Polygon/triangle-case.md)需要单独证明。
+
+把外框固定为正方形，再允许多枚补片，结论会随补片形状改变。
+
+* [两枚中心对称凸补片](Paper/Central-Fillers/contact-perimeters.md)可以互相接触，也可以碰到外框。其余奇数块全等凸片仍迫使整图都是框向矩形。
+* 若用一个或多个正三角形作补片，其余奇数块蓝砖全等且凸，[总共最少八块](Paper/Odd-Area/Blue-Minimum.md)。等号图在正方形对称下唯一，五块蓝砖都是 $15^\circ,15^\circ,150^\circ$ 三角形。去掉全等条件，另一个[极值问题](Paper/Odd-Area/Blue-Angles.md)也会得到 $150^\circ$。
+
 ### 从主问题往下读
 
 - **什么形状能铺正方形？** 按相似归类，所有可铺原型的[闭包](Paper/Odd-Congruent-Tilings/closure.md)由一个球面、一条两端接在球面上的弧和一个孤立点组成。孤立点是 Reid 四边形，它铺正方形[最少需要 126 块](Paper/Odd-Congruent-Tilings/reid.md)。
@@ -108,9 +130,13 @@ For prior and related work see the [references](Paper/Odd-Congruent-Tilings/refe
 
 丢失或错放重心时，[唯一复原的锐界](Paper/Odd-Squares/Errors.md)由块数的最小素因子决定。另一道问题要求同时避开贯缝和十字点，奇数块大于一时[最少需要 75 块](Paper/Odd-Squares/Seams.md)。
 
+用 27 根 $1\times3$ 长条铺满 $9\times9$ 正方形，共有 37,160 幅图。每次把若干整砖拼成的真子正方形转过直角，[最远的一对图需要转二十次](Paper/Odd-Squares/Turn-Graph.md)，最短路径却有 4,263,837,488 条。若外框未知、排除平行分条，再擦掉五个重心，[最多有八幅原图](Paper/Odd-Squares/Recovery-Lists.md)与剩余数据相符。
+
+另见[无平行对边四边形在四十块以内的完整谱](Paper/Odd-Congruent-Tilings/ten-tiles.md)、[两幅斜缝方图的全部闭合倍数](Proofs/Polygon-Constraints/Five-Nine-Other-Frequencies.md)。允许凹角的[五块和七块分条](Proofs/Small-Counts/README.md)已列出完整候选证明，仍待独立核读。
+
 ### 查阅与复算
 
-英文正文分为[九篇长文](Paper/README.md)和[七组专题证明](Proofs/README.md)。[成果总表](Results/README.md)按十四个方向组织 308 个专题，共收录 7,118 条陈述与例子、4,130 条证明思路与中间步骤、377 个研究或核验问题。表中包含条件结论、计算记录和已有答案的问题。
+想按问题挑选证明，可以从[百条结果选读](Guide/Main-Theorems.md)开始。英文正文分为[十篇长文](Paper/README.md)和[七组专题证明](Proofs/README.md)。[成果总表](Results/README.md)按十四个方向组织 308 个专题，共收录 7,118 条陈述与例子、4,130 条证明思路与中间步骤、377 个研究或核验问题。表中包含条件结论、计算记录和已有答案的问题。
 
 [程序与复算说明](Code/README.md)列出各项计算的范围，包括[二进面积界的缩短计算](Paper/Dyadic-Areas/reductions.md)。[勘误与适用范围](Guide/Scope-and-corrections.md)说明哪些结论仍需补证或复核。这些研究稿中的长证明尚未全部独立通核。研究、英文整理与核验程序的编写使用了 AI 工具。
 

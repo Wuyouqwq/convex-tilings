@@ -2,7 +2,7 @@
 
 **You Wu** · [Papers](../Paper/README.md) · [Scope and corrections](../Guide/Scope-and-corrections.md)
 
-The programs use the Python standard library. Each directory gives the commands to run from that directory and identifies the corresponding mathematical argument. Keep assertions enabled.
+Use Python 3.10 or later with assertions enabled. The Python code uses the standard library. Two searches also compile C++ with `g++` in a temporary directory. The regular-polygon angle search needs C++20, and the blue-piece search needs C++17. Each guide specifies which parts can be checked without a compiler.
 
 ## Finite calculations
 
@@ -16,6 +16,18 @@ The programs use the Python standard library. Each directory gives the commands 
 | Which quadrilaterals without parallel sides tile a parallelogram? | [Oblique frames](Oblique-Frames/README.md) | Angle rows, 401 noncyclic pairs, 323 cells in continuous parameter space, endpoint checks and control cases. |
 
 The [hand proof of the dyadic bound](../Paper/Dyadic-Areas/Hand/README.md) is self-contained with respect to these programs. In the [quadrilateral classification](../Paper/Odd-Congruent-Tilings/oblique-frames.md), the geometric arguments establish why the finite tests suffice. Rerunning a program verifies its output on the specified inputs. A shared geometric routine can affect more than one check.
+
+### A single exceptional polygon
+
+* [Odd orders at least five](Regular-Polygon/README.md) regenerates 86 angle lists for one regular polygon, checks the eliminations and treats several pentagons separately.
+* [An equilateral triangle](Triangle-Filler/check.py) uses exact rational arithmetic. Run `python -B check.py` from its directory. The [angle proof](../Paper/One-Regular-Polygon/triangle-angles.md) explains the 32,658 row spaces and the two terminal ranks.
+* [Blue pieces and equilateral triangles](Blue-Triangles/README.md) separates a fast check of the published face records from the much longer regeneration of all 50 branches.
+
+### Finite spectra, turns and recovery
+
+* [Ten tiles and orders through forty](Ten-Tiles/README.md) checks 3,134 candidate frames. The [proof](../Paper/Odd-Congruent-Tilings/ten-tiles.md) explains which earlier classification it uses.
+* [Square tilings](Square-Tilings/README.md) includes the turn graphs, their diameters and list sizes after erasures.
+* [Fivefold and ninefold angles](Five-and-Nine/README.md) checks finite sign tables, a contraction certificate for thirteen pieces and the multipliers for two explicit square tilings.
 
 ## Examples you can draw
 

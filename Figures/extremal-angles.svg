@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 950 360">
+<title>Six triangles at 120 degrees, five blue polygons and an eight-triangle strip</title>
+<rect width="950" height="360" fill="#fcfbf7"/>
+<polygon points="190.0000,162.0000 336.0000,162.0000 305.1466,131.1466" fill="#87bedb" stroke="#173957" stroke-width="1.55" stroke-linejoin="round"/>
+<polygon points="336.0000,162.0000 336.0000,16.0000 305.1466,131.1466" fill="#87bedb" stroke="#173957" stroke-width="1.55" stroke-linejoin="round"/>
+<polygon points="336.0000,16.0000 190.0000,162.0000 305.1466,131.1466" fill="#87bedb" stroke="#173957" stroke-width="1.55" stroke-linejoin="round"/>
+<polygon points="190.0000,162.0000 220.8534,46.8534 190.0000,16.0000" fill="#87bedb" stroke="#173957" stroke-width="1.55" stroke-linejoin="round"/>
+<polygon points="220.8534,46.8534 336.0000,16.0000 190.0000,16.0000" fill="#87bedb" stroke="#173957" stroke-width="1.55" stroke-linejoin="round"/>
+<polygon points="220.8534,46.8534 190.0000,162.0000 336.0000,16.0000" fill="#87bedb" stroke="#173957" stroke-width="1.55" stroke-linejoin="round"/>
+<circle cx="305.147" cy="131.147" r="2.85" fill="#133550"/>
+<circle cx="220.853" cy="46.853" r="2.85" fill="#133550"/>
+<text x="263.0" y="186" text-anchor="middle" fill="#173957" font-family="serif" font-size="18">Six triangles</text>
+<polygon points="470.0000,162.0000 489.5603,89.0000 470.0000,16.0000" fill="#87bedb" stroke="#173957" stroke-width="1.55" stroke-linejoin="round"/>
+<polygon points="470.0000,162.0000 543.0000,35.5603 489.5603,89.0000" fill="#87bedb" stroke="#173957" stroke-width="1.55" stroke-linejoin="round"/>
+<polygon points="762.0000,162.0000 742.4397,89.0000 689.0000,35.5603" fill="#87bedb" stroke="#173957" stroke-width="1.55" stroke-linejoin="round"/>
+<polygon points="762.0000,162.0000 762.0000,16.0000 742.4397,89.0000" fill="#87bedb" stroke="#173957" stroke-width="1.55" stroke-linejoin="round"/>
+<polygon points="470.0000,16.0000 543.0000,35.5603 689.0000,35.5603 762.0000,16.0000" fill="#d1e9ef" stroke="#173957" stroke-width="1.55" stroke-linejoin="round"/>
+<polygon points="470.0000,16.0000 489.5603,89.0000 543.0000,35.5603" fill="#ffdf85" stroke="#173957" stroke-width="1.55" stroke-linejoin="round"/>
+<polygon points="762.0000,16.0000 689.0000,35.5603 742.4397,89.0000" fill="#ffdf85" stroke="#173957" stroke-width="1.55" stroke-linejoin="round"/>
+<polygon points="470.0000,162.0000 616.0000,162.0000 543.0000,35.5603" fill="#ffdf85" stroke="#173957" stroke-width="1.55" stroke-linejoin="round"/>
+<polygon points="616.0000,162.0000 689.0000,35.5603 543.0000,35.5603" fill="#ffdf85" stroke="#173957" stroke-width="1.55" stroke-linejoin="round"/>
+<polygon points="616.0000,162.0000 762.0000,162.0000 689.0000,35.5603" fill="#ffdf85" stroke="#173957" stroke-width="1.55" stroke-linejoin="round"/>
+<circle cx="543.000" cy="35.560" r="2.85" fill="#133550"/>
+<text x="543.000" y="52.560" text-anchor="middle" font-family="serif" font-style="italic" font-size="15">P</text>
+<circle cx="689.000" cy="35.560" r="2.85" fill="#133550"/>
+<text x="689.000" y="52.560" text-anchor="middle" font-family="serif" font-style="italic" font-size="15">Q</text>
+<circle cx="489.560" cy="89.000" r="2.85" fill="#133550"/>
+<text x="478.560" y="81.000" text-anchor="middle" font-family="serif" font-style="italic" font-size="15">F</text>
+<circle cx="742.440" cy="89.000" r="2.85" fill="#133550"/>
+<text x="752.440" y="81.000" text-anchor="middle" font-family="serif" font-style="italic" font-size="15">G</text>
+<text x="616.0" y="186" text-anchor="middle" fill="#173957" font-family="serif" font-size="18">Five blue tiles</text>
+<polygon points="218.5000,318.0000 317.2269,261.0000 218.5000,204.0000" fill="#ffdf85" stroke="#173957" stroke-width="1.55" stroke-linejoin="round"/>
+<polygon points="731.5000,318.0000 731.5000,204.0000 632.7731,261.0000" fill="#ffdf85" stroke="#173957" stroke-width="1.55" stroke-linejoin="round"/>
+<polygon points="218.5000,318.0000 400.9000,261.0000 317.2269,261.0000" fill="#d1e9ef" stroke="#173957" stroke-width="1.55" stroke-linejoin="round"/>
+<polygon points="218.5000,318.0000 731.5000,318.0000 400.9000,261.0000" fill="#87bedb" stroke="#173957" stroke-width="1.55" stroke-linejoin="round"/>
+<polygon points="731.5000,318.0000 632.7731,261.0000 400.9000,261.0000" fill="#d1e9ef" stroke="#173957" stroke-width="1.55" stroke-linejoin="round"/>
+<polygon points="218.5000,204.0000 317.2269,261.0000 549.1000,261.0000" fill="#d1e9ef" stroke="#173957" stroke-width="1.55" stroke-linejoin="round"/>
+<polygon points="218.5000,204.0000 549.1000,261.0000 731.5000,204.0000" fill="#87bedb" stroke="#173957" stroke-width="1.55" stroke-linejoin="round"/>
+<polygon points="731.5000,204.0000 549.1000,261.0000 632.7731,261.0000" fill="#d1e9ef" stroke="#173957" stroke-width="1.55" stroke-linejoin="round"/>
+<circle cx="317.227" cy="261.000" r="2.85" fill="#133550"/>
+<text x="327.227" y="253.000" text-anchor="middle" font-family="serif" font-style="italic" font-size="15">U</text>
+<circle cx="632.773" cy="261.000" r="2.85" fill="#133550"/>
+<text x="621.773" y="253.000" text-anchor="middle" font-family="serif" font-style="italic" font-size="15">V</text>
+<circle cx="400.900" cy="261.000" r="2.85" fill="#133550"/>
+<text x="400.900" y="278.000" text-anchor="middle" font-family="serif" font-style="italic" font-size="15">S</text>
+<circle cx="549.100" cy="261.000" r="2.85" fill="#133550"/>
+<text x="549.100" y="253.000" text-anchor="middle" font-family="serif" font-style="italic" font-size="15">T</text>
+<text x="475.0" y="342" text-anchor="middle" fill="#173957" font-family="serif" font-size="18">Six blue triangles and two equilateral triangles</text>
+</svg>

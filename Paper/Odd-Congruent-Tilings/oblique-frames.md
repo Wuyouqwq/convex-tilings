@@ -876,3 +876,5 @@ $$
 A triangle and its half-turn about a side midpoint make a parallelogram. Choose the side opposite a nonright angle to obtain an oblique one. A trapezoid with just one parallel pair has a leg inclined to the bases at a nonright angle. Keep that leg on the outside and adjoin a half-turn about the midpoint of the other leg. This again gives an oblique frame with two tiles. A parallelogram is itself a one-tile frame. A rectangle cannot tile an oblique frame because no tile angle fits the acute corner.
 
 All these one- and two-tile units can be repeated to reach twelve whenever the prototile is eligible. Theorem 6 takes care of quadrilaterals without parallel sides, and the same two quadrilaterals still force divisibility by four and by six. This proves the corollary. $\square$
+
+For the orders of each of the three quadrilateral families, see [Ten copies and the spectrum through forty](ten-tiles.md).

@@ -38,9 +38,13 @@ In particular, any number of centrally symmetric equiangular polygons can be all
 
 **Theorem D. Separated holes.** Allow at most six centrally symmetric convex fillers of arbitrary angles. Suppose that each has positive distance from the frame boundary and that any two have positive distance from one another. Then the tiling is rigid.
 
-**Theorem E. Two interior holes, proposed extension.** With exactly two centrally symmetric convex fillers at positive distance from the frame boundary, rigidity persists even if they meet at a point or along a segment. This contact argument awaits independent verification.
+**Theorem E. Two interior holes.** With exactly two centrally symmetric convex fillers at positive distance from the frame boundary, rigidity persists even if they meet at a point or along a segment.
 
 In D and E one can remove the fillers and view them as holes in the rectangle. The positive distance from the frame is used to ensure that all wall segments come from the congruent targets.
+
+**Theorem F. Two fillers in a square.** In a square, two centrally symmetric convex fillers may meet one another and the boundary. The targets may even be similar with positive integer linear scales of odd sum. Every piece is a rectangle parallel to the frame.
+
+For a $W\times H$ rectangle with $W\ge H$, the conclusion of F holds if the two fillers admit a weak separating line with normal $(\nu_x,\nu_y)$ satisfying $3|\nu_y|\le4|\nu_x|$, where the first coordinate is along the longer side. Either choice of axes is available in a square.
 
 ## Proofs
 
@@ -49,5 +53,6 @@ In D and E one can remove the fillers and view them as holes in the rectangle. T
 3. [A sweep for the angle bound](scan.md) proves C. The sweep keeps track of the lengths and the order of the segments separating the pieces already visited from the other pieces.
 4. [Centrally symmetric holes inside a rectangle](holes.md) proves the common reductions for D and E. For D we exclude [hexagons](hexagonal-targets.md), then pentagons with [two consecutive runs](pentagon-classes.md) or [alternating classes](alternating.md). The proof ends with [a rank bound and the last two cases](area-rank.md).
 5. [Two interior holes that may meet](touching.md) gives the argument for E, using the pentagon reductions, winding numbers and the integer case of B.
+6. [Positive winding](contact-winding.md) and [a sharp perimeter estimate](contact-perimeters.md) prove F. This proof allows boundary contact and needs no classification of pentagonal targets.
 
 For the different hypothesis of rotational symmetry of even order at least four, see [Odd area and rotational symmetry](../Odd-Area/README.md). The results there also allow unequal scales under an area hypothesis. The sweeps for Theorem C use congruence in comparisons of individual side lengths.

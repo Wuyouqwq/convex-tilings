@@ -1,0 +1,107 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 410" width="1100" height="410" role="img" aria-labelledby="title desc">
+<title id="title">The unique diametral pair and a midpoint</title>
+<desc id="desc">The endpoints P and its quarter turn are ten moves each from a common midpoint Z. Teal bars are horizontal and ochre bars vertical. The distances to the two grids are printed below.</desc>
+<rect width="1100" height="410" rx="13" fill="#fbfaf6"/>
+<g text-anchor="middle" fill="#193942" font-family="Georgia,serif">
+<text x="166" y="39" font-size="27" font-style="italic">P</text>
+<g transform="translate(31 60)">
+<rect width="270" height="270" fill="#193942"/>
+<rect x="1" y="241" rx="2" width="88" height="28" fill="#258384"/>
+<rect x="91" y="241" rx="2" width="88" height="28" fill="#258384"/>
+<rect x="181" y="241" rx="2" width="88" height="28" fill="#258384"/>
+<rect x="31" y="211" rx="2" width="88" height="28" fill="#258384"/>
+<rect x="151" y="211" rx="2" width="88" height="28" fill="#258384"/>
+<rect x="31" y="181" rx="2" width="88" height="28" fill="#258384"/>
+<rect x="151" y="181" rx="2" width="88" height="28" fill="#258384"/>
+<rect x="31" y="151" rx="2" width="88" height="28" fill="#258384"/>
+<rect x="151" y="151" rx="2" width="88" height="28" fill="#258384"/>
+<rect x="1" y="121" rx="2" width="88" height="28" fill="#258384"/>
+<rect x="91" y="121" rx="2" width="88" height="28" fill="#258384"/>
+<rect x="181" y="121" rx="2" width="88" height="28" fill="#258384"/>
+<rect x="31" y="91" rx="2" width="88" height="28" fill="#258384"/>
+<rect x="151" y="91" rx="2" width="88" height="28" fill="#258384"/>
+<rect x="31" y="61" rx="2" width="88" height="28" fill="#258384"/>
+<rect x="151" y="61" rx="2" width="88" height="28" fill="#258384"/>
+<rect x="31" y="31" rx="2" width="88" height="28" fill="#258384"/>
+<rect x="151" y="31" rx="2" width="88" height="28" fill="#258384"/>
+<rect x="1" y="1" rx="2" width="88" height="28" fill="#258384"/>
+<rect x="91" y="1" rx="2" width="88" height="28" fill="#258384"/>
+<rect x="181" y="1" rx="2" width="88" height="28" fill="#258384"/>
+<rect x="1" y="151" rx="2" width="28" height="88" fill="#da9045"/>
+<rect x="121" y="151" rx="2" width="28" height="88" fill="#da9045"/>
+<rect x="241" y="151" rx="2" width="28" height="88" fill="#da9045"/>
+<rect x="1" y="31" rx="2" width="28" height="88" fill="#da9045"/>
+<rect x="121" y="31" rx="2" width="28" height="88" fill="#da9045"/>
+<rect x="241" y="31" rx="2" width="28" height="88" fill="#da9045"/>
+</g>
+<text x="166" y="374" font-size="21">d(H) = 10 &#160;&#160; d(V) = 13</text>
+<text x="550" y="39" font-size="27" font-style="italic">Z</text>
+<g transform="translate(415 60)">
+<rect width="270" height="270" fill="#193942"/>
+<rect x="1" y="241" rx="2" width="88" height="28" fill="#258384"/>
+<rect x="91" y="241" rx="2" width="88" height="28" fill="#258384"/>
+<rect x="181" y="241" rx="2" width="88" height="28" fill="#258384"/>
+<rect x="1" y="211" rx="2" width="88" height="28" fill="#258384"/>
+<rect x="91" y="211" rx="2" width="88" height="28" fill="#258384"/>
+<rect x="181" y="211" rx="2" width="88" height="28" fill="#258384"/>
+<rect x="1" y="181" rx="2" width="88" height="28" fill="#258384"/>
+<rect x="91" y="181" rx="2" width="88" height="28" fill="#258384"/>
+<rect x="181" y="181" rx="2" width="88" height="28" fill="#258384"/>
+<rect x="1" y="151" rx="2" width="88" height="28" fill="#258384"/>
+<rect x="151" y="151" rx="2" width="88" height="28" fill="#258384"/>
+<rect x="1" y="121" rx="2" width="88" height="28" fill="#258384"/>
+<rect x="151" y="121" rx="2" width="88" height="28" fill="#258384"/>
+<rect x="1" y="91" rx="2" width="88" height="28" fill="#258384"/>
+<rect x="151" y="91" rx="2" width="88" height="28" fill="#258384"/>
+<rect x="151" y="61" rx="2" width="88" height="28" fill="#258384"/>
+<rect x="151" y="31" rx="2" width="88" height="28" fill="#258384"/>
+<rect x="151" y="1" rx="2" width="88" height="28" fill="#258384"/>
+<rect x="91" y="91" rx="2" width="28" height="88" fill="#da9045"/>
+<rect x="121" y="91" rx="2" width="28" height="88" fill="#da9045"/>
+<rect x="241" y="91" rx="2" width="28" height="88" fill="#da9045"/>
+<rect x="1" y="1" rx="2" width="28" height="88" fill="#da9045"/>
+<rect x="31" y="1" rx="2" width="28" height="88" fill="#da9045"/>
+<rect x="61" y="1" rx="2" width="28" height="88" fill="#da9045"/>
+<rect x="91" y="1" rx="2" width="28" height="88" fill="#da9045"/>
+<rect x="121" y="1" rx="2" width="28" height="88" fill="#da9045"/>
+<rect x="241" y="1" rx="2" width="28" height="88" fill="#da9045"/>
+</g>
+<text x="550" y="374" font-size="21">d(H) = 4 &#160;&#160; d(V) = 4</text>
+<text x="934" y="39" font-size="27" font-style="italic">R(P)</text>
+<g transform="translate(799 60)">
+<rect width="270" height="270" fill="#193942"/>
+<rect x="31" y="241" rx="2" width="88" height="28" fill="#258384"/>
+<rect x="151" y="241" rx="2" width="88" height="28" fill="#258384"/>
+<rect x="31" y="121" rx="2" width="88" height="28" fill="#258384"/>
+<rect x="151" y="121" rx="2" width="88" height="28" fill="#258384"/>
+<rect x="31" y="1" rx="2" width="88" height="28" fill="#258384"/>
+<rect x="151" y="1" rx="2" width="88" height="28" fill="#258384"/>
+<rect x="1" y="181" rx="2" width="28" height="88" fill="#da9045"/>
+<rect x="121" y="181" rx="2" width="28" height="88" fill="#da9045"/>
+<rect x="241" y="181" rx="2" width="28" height="88" fill="#da9045"/>
+<rect x="31" y="151" rx="2" width="28" height="88" fill="#da9045"/>
+<rect x="61" y="151" rx="2" width="28" height="88" fill="#da9045"/>
+<rect x="91" y="151" rx="2" width="28" height="88" fill="#da9045"/>
+<rect x="151" y="151" rx="2" width="28" height="88" fill="#da9045"/>
+<rect x="181" y="151" rx="2" width="28" height="88" fill="#da9045"/>
+<rect x="211" y="151" rx="2" width="28" height="88" fill="#da9045"/>
+<rect x="1" y="91" rx="2" width="28" height="88" fill="#da9045"/>
+<rect x="121" y="91" rx="2" width="28" height="88" fill="#da9045"/>
+<rect x="241" y="91" rx="2" width="28" height="88" fill="#da9045"/>
+<rect x="31" y="31" rx="2" width="28" height="88" fill="#da9045"/>
+<rect x="61" y="31" rx="2" width="28" height="88" fill="#da9045"/>
+<rect x="91" y="31" rx="2" width="28" height="88" fill="#da9045"/>
+<rect x="151" y="31" rx="2" width="28" height="88" fill="#da9045"/>
+<rect x="181" y="31" rx="2" width="28" height="88" fill="#da9045"/>
+<rect x="211" y="31" rx="2" width="28" height="88" fill="#da9045"/>
+<rect x="1" y="1" rx="2" width="28" height="88" fill="#da9045"/>
+<rect x="121" y="1" rx="2" width="28" height="88" fill="#da9045"/>
+<rect x="241" y="1" rx="2" width="28" height="88" fill="#da9045"/>
+</g>
+<text x="934" y="374" font-size="21">d(H) = 13 &#160;&#160; d(V) = 10</text>
+<text x="358" y="185" font-size="19">10 turns</text>
+<path d="M 320 202 h 76 m -7 -5 l 7 5 -7 5" fill="none" stroke="#193942" stroke-width="2"/>
+<text x="742" y="185" font-size="19">10 turns</text>
+<path d="M 704 202 h 76 m -7 -5 l 7 5 -7 5" fill="none" stroke="#193942" stroke-width="2"/>
+</g>
+</svg>

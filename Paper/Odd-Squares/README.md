@@ -32,3 +32,9 @@ For a fixed rectangle, [orientation counts](../../Proofs/Tiling-Spectra/Rectangl
 ## Losing points and forbidding seams
 
 [Errors and erasures](Errors.md) gives the exact threshold for unknown nonstrip tilings at odd composite counts. In a different direction, [through seams and four-way junctions](Seams.md) can first be avoided together at 75 pieces among odd counts greater than one. See [the enumeration](../../Code/Square-Tilings/README.md) for all five symmetry classes.
+
+## What changes after a turn?
+
+In a $9\times9$ square, turning a smaller square changes the seams without moving the frame. Among the 37,160 tilings by $1\times3$ bars, how far apart can two pictures be? [Twenty turns](Turn-Graph.md), with just one unordered pair at that distance.
+
+Erasing two centers can hide a turn. [Recovering the axes and dimensions](Recovery.md) treats an unknown frame, [minimum distance](Recovery-Distance.md) a fixed frame, and [list sizes](Recovery-Lists.md) the sharp number of possible originals. There are separate results for [projections](Recovery-Projections.md) and [rectangular frames](Recovery-Rectangles.md).

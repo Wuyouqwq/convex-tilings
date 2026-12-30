@@ -13,3 +13,7 @@ Run `python -B hexagon.py` to draw [the repeatable strip](../../Paper/Odd-Area/h
 
 * `python -B blue_triangles.py` draws [the five-, eight- and nine-blue examples](../../Figures/blue-triangles.svg). It checks side lengths, containment, area and pairwise separation numerically. The [proof](../../Paper/Odd-Area/Blue-Triangles.md) uses the exact angles.
 * `python -B hexagon_counts.py` draws [all seven completions by five similar triangles](../../Figures/hexagon-counts.svg). It works with rational pairs $(x,y)$ representing $(x,\sqrt3\,y)$ and checks the triangle shapes, areas, containment and separation by exact arithmetic. The [classification](../../Paper/Odd-Area/hexagon-counts.md) explains why the list is exhaustive.
+
+## Angle bounds
+
+Run `python -B extremal_angles.py` to regenerate [three equality drawings](../../Figures/extremal-angles.svg) and check their coordinates numerically. The [proof](../../Paper/Odd-Area/Blue-Angles.md) uses exact angles and lengths.

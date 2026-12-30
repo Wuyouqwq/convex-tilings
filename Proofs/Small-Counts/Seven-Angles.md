@@ -99,3 +99,5 @@ If $h=4$ the four wall matrices cancel by quarter-turn symmetry. The other three
 Finally choose a nonzero row vector $\ell$ with $\ell V=0$ modulo seven. Both coordinates are nonzero since each entry of $V$ is nonzero of absolute value at most six. Give the counterclockwise prototype base its projected right normal $z$. The corresponding normals on the actual counterclockwise tile boundaries are $B_i z$, since a reflection also reverses traversal. Their weights $\ell B_i z$ sum to zero. Matched internal bases cancel, whereas three wall normals sum to the negative of the fourth, of nonzero weight. This contradiction proves $h\le2$.
 
 In the three- and five-leaf cases the table now gives $E=3$, so $\nu=0$ forces whole matching of every internal unit edge. This completes the reduction.
+
+Continue with [the common reduction](Seven-Frontier.md).

@@ -29,7 +29,7 @@ For a short proof that does not assume congruence, see [the third edge moment](P
 
 ## What do five or seven copies force without convexity?
 
-[Small counts](Small-Counts/README.md) allows simple polygonal tiles with reflex corners. The proposed five-strip theorem for a unit square has separate [nonorthogonal](Small-Counts/Five.md) and [orthogonal](Small-Counts/Orthogonal.md) arguments. The general nonconvex conclusion is still under review. Seven congruent **orthogonal** polygons likewise give seven strips. For seven nonorthogonal copies, the [angle reduction](Small-Counts/Seven-Angles.md) leaves four candidate angle lists. It does not establish that any of them can be realized.
+[Small counts](Small-Counts/README.md) allows simple polygonal tiles with reflex corners. The [orthogonal argument](Small-Counts/Orthogonal.md) gives strips for five and seven copies. For general simple polygons the proposed strip proofs now include the [five-copy argument](Small-Counts/Five.md) and both the [single](Small-Counts/Seven-Single.md) and [double](Small-Counts/Seven-Double.md) junction cases at seven. These general arguments are under review. See also [section denominators](Small-Counts/Section-Denominators.md) and [a band of two tiles](Small-Counts/Two-Tile-Bands.md).
 
 ## How far do junctions and polygon sides determine a dissection?
 

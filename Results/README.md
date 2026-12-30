@@ -4,6 +4,8 @@
 
 The fourteen subject guides overlap. For instance, a question about the areas of a set of triangles may appear under both *Areas* and *Squares*. Each entry has one permanent address. Follow a link such as [T240001](Topics/G0110.md#t240001) for the dyadic bound or search this directory for an identifier.
 
+For direct links to selected arguments, see [A hundred results on tilings](../Guide/Main-Theorems.md).
+
 ## Subject guides
 
 | Subject | Starting question | Topics |
