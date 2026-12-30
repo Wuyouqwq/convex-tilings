@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="530" height="530" viewBox="0 0 530 530" role="img" aria-labelledby="title description">
+<title id="title">Eleven isosceles right triangles</title>
+<desc id="description">Labels match the coordinates in the table. The last five triangles, in amber, occupy the small pentagon at the left of the square.</desc>
+<rect width="530" height="530" fill="#fcfbf7"/>
+<polygon points="12.0000,518.0000 301.1429,518.0000 12.0000,228.8571" fill="#bcd1e5" stroke="#163449" stroke-width="2" stroke-linejoin="round"/>
+<text x="108.381" y="429.779" font-size="24" font-family="Georgia, 'Times New Roman', serif" font-style="normal" font-weight="normal" fill="#163449" text-anchor="middle">1</text>
+<polygon points="301.1429,518.0000 518.0000,301.1429 84.2857,301.1429" fill="#d4e2ef" stroke="#163449" stroke-width="2" stroke-linejoin="round"/>
+<text x="301.143" y="381.589" font-size="24" font-family="Georgia, 'Times New Roman', serif" font-style="normal" font-weight="normal" fill="#163449" text-anchor="middle">2</text>
+<polygon points="518.0000,518.0000 518.0000,301.1429 301.1429,518.0000" fill="#bfd5e7" stroke="#163449" stroke-width="2" stroke-linejoin="round"/>
+<text x="445.714" y="453.874" font-size="24" font-family="Georgia, 'Times New Roman', serif" font-style="normal" font-weight="normal" fill="#163449" text-anchor="middle">3</text>
+<polygon points="518.0000,301.1429 518.0000,12.0000 228.8571,301.1429" fill="#bcd1e5" stroke="#163449" stroke-width="2" stroke-linejoin="round"/>
+<text x="421.619" y="212.922" font-size="24" font-family="Georgia, 'Times New Roman', serif" font-style="normal" font-weight="normal" fill="#163449" text-anchor="middle">4</text>
+<polygon points="265.0000,265.0000 518.0000,12.0000 12.0000,12.0000" fill="#d4e2ef" stroke="#163449" stroke-width="2" stroke-linejoin="round"/>
+<text x="265.000" y="104.493" font-size="24" font-family="Georgia, 'Times New Roman', serif" font-style="normal" font-weight="normal" fill="#163449" text-anchor="middle">5</text>
+<polygon points="12.0000,228.8571 228.8571,228.8571 12.0000,12.0000" fill="#bfd5e7" stroke="#163449" stroke-width="2" stroke-linejoin="round"/>
+<text x="84.286" y="164.731" font-size="24" font-family="Georgia, 'Times New Roman', serif" font-style="normal" font-weight="normal" fill="#163449" text-anchor="middle">6</text>
+<polygon points="265.0000,265.0000 228.8571,228.8571 228.8571,301.1429" fill="#f7d68f" stroke="#163449" stroke-width="2" stroke-linejoin="round"/>
+<text x="240.905" y="270.780" font-size="17" font-family="Georgia, 'Times New Roman', serif" font-style="normal" font-weight="normal" fill="#163449" text-anchor="middle">7</text>
+<polygon points="228.8571,301.1429 228.8571,228.8571 156.5714,301.1429" fill="#f9e6bb" stroke="#163449" stroke-width="2" stroke-linejoin="round"/>
+<text x="204.762" y="282.828" font-size="17" font-family="Georgia, 'Times New Roman', serif" font-style="normal" font-weight="normal" fill="#163449" text-anchor="middle">8</text>
+<polygon points="156.5714,301.1429 228.8571,228.8571 84.2857,228.8571" fill="#f7d68f" stroke="#163449" stroke-width="2" stroke-linejoin="round"/>
+<text x="156.571" y="258.732" font-size="17" font-family="Georgia, 'Times New Roman', serif" font-style="normal" font-weight="normal" fill="#163449" text-anchor="middle">9</text>
+<polygon points="84.2857,301.1429 156.5714,301.1429 84.2857,228.8571" fill="#f9e6bb" stroke="#163449" stroke-width="2" stroke-linejoin="round"/>
+<text x="108.381" y="282.828" font-size="17" font-family="Georgia, 'Times New Roman', serif" font-style="normal" font-weight="normal" fill="#163449" text-anchor="middle">10</text>
+<polygon points="84.2857,301.1429 84.2857,228.8571 12.0000,228.8571" fill="#f7d68f" stroke="#163449" stroke-width="2" stroke-linejoin="round"/>
+<text x="60.190" y="258.732" font-size="17" font-family="Georgia, 'Times New Roman', serif" font-style="normal" font-weight="normal" fill="#163449" text-anchor="middle">11</text>
+<polygon points="12.0000,12.0000 518.0000,12.0000 518.0000,518.0000 12.0000,518.0000" fill="none" stroke="#163449" stroke-width="3" stroke-linejoin="round"/>
+</svg>

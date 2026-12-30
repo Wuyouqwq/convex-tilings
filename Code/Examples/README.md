@@ -1,0 +1,10 @@
+# Examples for the geometric arguments
+
+Run `python -B figures.py` with Python 3.10 or later. The script regenerates three vector drawings in [Figures](../../Figures/).
+
+* The [Reid rectangle](../../Paper/Odd-Congruent-Tilings/reid.md) uses integer coordinates. The [seven trapezoids](../../Guide/Scope-and-corrections.md#a-seven-piece-counterexample) use the coordinates $(x,\sqrt3\,y)$ with integers $x,y$. In each case the script verifies strict convexity, dimensions of the frame, area, the full list of six squared distances within each quadrilateral, and separation of every pair by a supporting line. These checks use exact arithmetic. The vertex tables specify the individual shapes.
+* The [fifth moment example](../../Proofs/Polygon-Constraints/Odd-Multipliers.md) is evaluated numerically to check the illustration. The exact proof appears in the note.
+
+## Four and six copies around a regular hexagon
+
+Run `python -B hexagon.py` to draw [the repeatable strip](../../Paper/Odd-Area/hexagon.md). Computation in $\mathbb Q(\sqrt3)$ checks the four- and six-piece constructions. The code compares squared distances and triangle areas, subdivides edges at junctions and cancels the two oriented boundaries. Only the final conversion to drawing coordinates uses floating point.

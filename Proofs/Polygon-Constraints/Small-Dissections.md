@@ -33,7 +33,7 @@ If $I\ge3$, equality forces all four error terms to vanish and the interior grap
 
 For $I=2$ the first identity gives $\ell=7$, $\alpha=D=F=0$. The second gives $\beta=e_I\le1$. If the two interior vertices were nonadjacent, every bounded triangle would consume an edge of the outer seven-cycle, while nine triangles are needed. Thus there is one chord cutting off a triangular ear. Removing the ear leaves a six-cycle with the two interior vertices each adjacent to four successive boundary vertices and to each other. The ear can only be restored between two degree-three vertices since degree five would leave no frame side. This is the fifth pattern. All bounded faces in both graphs are triangles.
 
-The further angle assignment test for a **common cyclic order** leaves a rectangle, $(144,72,72,72)$ or $(150,90,60,60)$ in degrees. It also gives a lower bound of three similarity classes. In the last family a three-class realization has multiplicities $3,5,1$ and each class consists of congruent pieces. The $72^\circ$ family requires five similarity classes for each fixed frame. These shape counts use length-ratio tests beyond the graph calculation.
+The further angle assignment test for a **common cyclic order** leaves a rectangle, $(144,72,72,72)$ or $(150,90,60,60)$ in degrees. It also gives a lower bound of three similarity classes. In the last family a three-class realization has multiplicities $3,5,1$ and each class consists of congruent pieces. For each fixed frame in the $72^\circ$ family, five similarity classes suffice and at least three are necessary. The proposed minimum of five uses a further test of 15,540 partitions into four groups. The individual exclusions still need verification. See the [scope of the nine-piece argument](../../Guide/Scope-and-corrections.md).
 
 ## 2. Eight pieces in every rectangle
 
@@ -220,7 +220,7 @@ The tables below record the further case analyses. The nine-piece graph argument
 
 ### Minimum over common cyclic orders for each fixed quadrilateral
 
-The complete list through ten pieces is as follows. Frame angles are cyclic and in degrees.
+Here is the reported list through ten pieces. Its exhaustiveness depends on the 242-model exclusion. See the [status of the individual classifications](../../Guide/Scope-and-corrections.md). Frame angles are cyclic and in degrees.
 
 | Minimum | Frame | Additional restrictions |
 | ---: | --- | --- |
@@ -232,9 +232,11 @@ The complete list through ten pieces is as follows. Frame angles are cyclic and 
 | 10 | $(90,90,120,60)$ | Long to short base ratio $>5/4$ |
 | 10 | $(120,60,120,60)$ | Parallelogram other than a rhombus |
 
-If equal areas are required, the global minimum over nonrectangular quadrilaterals is ten. At ten the angle order must be $(60,90,120,150,120)$ and the frame a right trapezoid with base ratio greater than $5/4$. This ratio is necessary for equal areas. The minimum over nonrectangular rhombi is bounded by 13 and 14 from the small-map tests and construction alone. The additional supplementary-pair classification excludes 13.
+If equal areas are required, the global minimum over nonrectangular quadrilaterals is ten. The further classification, subject to its finite checks, would force the angle order at ten to be $(60,90,120,150,120)$ and the frame a right trapezoid with base ratio greater than $5/4$. The restriction on the ratio is part of that classification. The minimum over nonrectangular rhombi is bounded by 13 and 14 from the small-map tests and construction alone. The reported exclusion of 13 depends on a supplementary-pair classification that still requires verification.
 
 ### Fixed orders
+
+The next four items summarize the classification calculations. In particular the exclusions for a single tile at the obtuse corner and the initial counts for the triangle use additional finite analyses. The [status table](../../Guide/Scope-and-corrections.md) separates the constructions from the lower bounds.
 
 Let $P=(60,90,120,150,120)$, $P'=(60,90,150,120,120)$ and $B(u)=(120,60,60,u,300-u)$, $120<u<180$.
 
@@ -253,7 +255,9 @@ For clarity, the following bounds use fixed orders and additional endpoint-weigh
 | $40,80,120,140,160$ | $80,80,80,120$ | $abdec$ | 18 |
 | $72,90,108,126,144$ | $72,72,72,144$ | $abdec$ | 24 |
 | $72,90,108,126,144$ | $72,72,72,144$ | $abedc$ | 18 |
-| $45,90,112.5,135,157.5$ | $45^\circ$ parallelogram | $abecd$ | 26 |
+| $45,90,112.5,135,157.5$ | $45^\circ$ parallelogram | $abecd$ | 26 (reported) |
+
+In the last row the pentagons may have different shapes. The certificate for the count 26 is still needed. For similar copies of one shape the [geometric argument](../../Paper/Dyadic-Areas/Hand/02.md) rules out every count.
 
 In the last row at least four interior T-junctions are required. Measure directed edges in steps of $\pi/8$ with frame directions $0,2,8,10$. If $O$ counts tiles with odd direction index on $ab$ and $H$ counts full $aee$ junctions where the $a$ comes from such a tile, the directional weight bound is $O\ge H\ge4$. This parity refers to direction and is independent of reflection.
 

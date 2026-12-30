@@ -2,6 +2,10 @@
 
 Start with the [main papers](../Paper/README.md) for the central theorems. The questions below lead to individual proofs, constructions and open cases. A **prototile** specifies the shape of a piece. **Congruent** copies have a common size, while **similar** copies may have different scales. A **frame** is the region to be tiled.
 
+[All statements and proof ideas](../Results/README.md) · [Qualifications and corrections](../Guide/Scope-and-corrections.md) · [Longer papers](../Paper/README.md)
+
+For a short proof that does not assume congruence, see [the third edge moment](Polygon-Constraints/Third-Moment.md). Its [odd-multiplier counterpart](Polygon-Constraints/Odd-Multipliers.md) includes the sharp five-piece example.
+
 ## Can a changing shape be realized by continuously moving the tiles?
 
 [Prototile spaces](Prototile-Spaces/README.md) studies the difference between choosing a shape and choosing an arrangement of its copies. In a $12\times6$ rectangle with twelve tiles, a chain of shapes admits a continuous choice of tiling near every point, yet no choice works on the entire chain. The [continuous selection criterion](Prototile-Spaces/Continuous-Sections.md) reduces the question on these chains to tiling by a rectangle. For a different notion of freedom, [local retilings](Prototile-Spaces/Local-Retilings.md) counts exactly $2^k$ arrangements of a finite patch containing $k$ complete cells in the specified equal-arm grid. The patch count assumes that grid.
@@ -16,7 +20,7 @@ Start with the [main papers](../Paper/README.md) for the central theorems. The q
 
 ## What do five or seven copies force without convexity?
 
-[Small counts](Small-Counts/README.md) allows simple polygonal tiles with reflex corners. In the unit square, [the five-copy argument](Small-Counts/Five.md) together with [the orthogonal case](Small-Counts/Orthogonal.md) forces five parallel strips of width $1/5$. Seven congruent **orthogonal** polygons likewise give seven strips. For seven nonorthogonal copies, the [angle reduction](Small-Counts/Seven-Angles.md) leaves four candidate angle lists. It does not establish that any of them can be realized.
+[Small counts](Small-Counts/README.md) allows simple polygonal tiles with reflex corners. The proposed five-strip theorem for a unit square has separate [nonorthogonal](Small-Counts/Five.md) and [orthogonal](Small-Counts/Orthogonal.md) arguments. The general nonconvex conclusion is still under review. Seven congruent **orthogonal** polygons likewise give seven strips. For seven nonorthogonal copies, the [angle reduction](Small-Counts/Seven-Angles.md) leaves four candidate angle lists. It does not establish that any of them can be realized.
 
 ## How far do junctions and polygon sides determine a dissection?
 

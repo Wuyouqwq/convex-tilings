@@ -2,7 +2,8 @@ cff-version: 1.2.0
 message: "For individual manuscripts, use the corresponding entry in citation.bib."
 title: "Convex Tilings"
 authors:
-  - name: "Wuyouqwq"
+  - family-names: Wu
+    given-names: You
 repository-code: "https://github.com/Wuyouqwq/convex-tilings"
 url: "https://github.com/Wuyouqwq/convex-tilings"
-date-released: "2026-12-27"
+date-released: "2026-12-30"

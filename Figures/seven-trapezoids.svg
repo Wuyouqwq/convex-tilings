@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="660" height="510" viewBox="0 0 660 510">
+<title>Seven equal-area right trapezoids of two shapes</title>
+<rect width="100%" height="100%" fill="#fcfbf7"/>
+<polygon points="18.00000,486.59994 330.00000,486.59994 240.85714,332.19998 18.00000,332.19998" stroke="#163449" fill="#9bd7d4" stroke-width="1.8" stroke-linejoin="round"/>
+<text x="151.714" y="416.400" text-anchor="middle" font-size="24" font-family="Georgia,serif" fill="#163449">1</text>
+<polygon points="18.00000,332.19998 62.57143,332.19998 240.85714,23.40006 18.00000,23.40006" stroke="#163449" fill="#f3e2bd" stroke-width="1.8" stroke-linejoin="round"/>
+<text x="84.857" y="184.800" text-anchor="middle" font-size="24" font-family="Georgia,serif" fill="#163449">2</text>
+<polygon points="62.57143,332.19998 240.85714,332.19998 352.28571,139.20003 218.57143,62.00005" stroke="#163449" fill="#9bd7d4" stroke-width="1.8" stroke-linejoin="round"/>
+<text x="218.571" y="223.400" text-anchor="middle" font-size="24" font-family="Georgia,serif" fill="#163449">3</text>
+<polygon points="218.57143,62.00005 486.00000,216.40001 597.42857,23.40006 240.85714,23.40006" stroke="#163449" fill="#f3e2bd" stroke-width="1.8" stroke-linejoin="round"/>
+<text x="385.714" y="88.300" text-anchor="middle" font-size="24" font-family="Georgia,serif" fill="#163449">4</text>
+<polygon points="419.14286,332.19998 642.00000,332.19998 642.00000,23.40006 597.42857,23.40006" stroke="#163449" fill="#f3e2bd" stroke-width="1.8" stroke-linejoin="round"/>
+<text x="575.143" y="184.800" text-anchor="middle" font-size="24" font-family="Georgia,serif" fill="#163449">5</text>
+<polygon points="240.85714,332.19998 330.00000,486.59994 486.00000,216.40001 352.28571,139.20003" stroke="#163449" fill="#9bd7d4" stroke-width="1.8" stroke-linejoin="round"/>
+<text x="352.286" y="300.600" text-anchor="middle" font-size="24" font-family="Georgia,serif" fill="#163449">6</text>
+<polygon points="330.00000,486.59994 642.00000,486.59994 642.00000,332.19998 419.14286,332.19998" stroke="#163449" fill="#9bd7d4" stroke-width="1.8" stroke-linejoin="round"/>
+<text x="508.286" y="416.400" text-anchor="middle" font-size="24" font-family="Georgia,serif" fill="#163449">7</text>
+</svg>

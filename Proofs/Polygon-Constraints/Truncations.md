@@ -179,9 +179,9 @@ There is also an obstruction for any frame similar to a polygon with rational ve
 Two intermediate hypotheses between free lengths and a single congruence class are useful.
 
 * Put $s=\sqrt2$, $k=s-1$, $w=1+s$, and use vertices $(0,0),(w,0),(w,c),(s,1+c),(0,1+c)$. The lowest-endpoint exclusion for parallelograms allows the parameters to vary independently if they all lie in $(0,k)$, or if they all lie in $[k/2,k]$. These are separate tests. A possible example in $(0,k]$ would have to use both $k$ and some value strictly below $k/2$.
-* If all pieces are cut rectangles with equal legs of one fixed physical length, their other dimensions may vary. The boundary is still rectangular. Cut edges occur in pairs or in even cycles, giving an even piece count. The stronger bound $N\ge16$ uses a finite feasibility analysis of 23, 79 and 161 linear models at counts 10, 12 and 14, respectively. It is a lower bound only.
+* If all pieces are cut rectangles with equal legs of one fixed physical length, their other dimensions may vary. The boundary is still rectangular. Cut edges occur in pairs or in even cycles, giving an even piece count. The reported stronger bound $N\ge16$ uses a finite feasibility analysis of 23, 79 and 161 linear models at counts 10, 12 and 14, respectively. It is a lower bound only.
 
-Distinct linear scales and the ratio $R$ are different invariants. The following case-specific bounds use additional junction and orientation analyses.
+Distinct linear scales and the ratio $R$ are different invariants. The following case-specific bounds use additional junction and orientation analyses. The two $DBUVE$ tests and the exclusion for $ABCED$ remain subject to checks of those analyses. See the [scope notes](../../Guide/Scope-and-corrections.md) before using them as lower bounds.
 
 * The order $(120,60,60,u,300-u)$ in degrees with $120<u<180$ requires at least four scales. The frame angles are $60,60,120,120$ as a multiset.
 * For the order $D,B,U,V,E$ with $D=90^\circ$, $B=180^\circ-\theta$, $E=\theta$ and $U,V$ the two angles $90^\circ+\theta/2,180^\circ-\theta/2$, the four-scale test concerns $0<\theta<90^\circ$ excluding $45^\circ,60^\circ$. The stronger five-scale test additionally assumes $BU=EV$ and $R\le2+\sqrt2$. Both tests require the corresponding seam case analysis.

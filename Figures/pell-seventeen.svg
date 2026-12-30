@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="439" viewBox="0 0 1000 439" role="img" aria-labelledby="title description">
+<title id="title">Seventeen triangles in each of two frames</title>
+<desc id="description">For p = 3 and q = 2 the nine blue triangles and eight amber triangles each occupy half the frame. The seam is a diagonal in the square and a V in the rectangle.</desc>
+<rect width="1000" height="439" fill="#fcfbf7"/>
+<text x="43.000" y="42.000" font-size="19" font-family="Arial, Helvetica, sans-serif" font-style="normal" font-weight="bold" fill="#a74425" text-anchor="start">A</text>
+<text x="73.000" y="43.000" font-size="25" font-family="Georgia, 'Times New Roman', serif" font-style="normal" font-weight="normal" fill="#163449" text-anchor="start">Square</text>
+<polygon points="43.0000,163.3333 138.3333,163.3333 43.0000,68.0000" fill="#bcd1e5" stroke="#163449" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="138.3333,258.6667 233.6667,258.6667 138.3333,163.3333" fill="#bcd1e5" stroke="#163449" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="233.6667,354.0000 329.0000,354.0000 233.6667,258.6667" fill="#bcd1e5" stroke="#163449" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="257.5000,139.5000 329.0000,211.0000 329.0000,68.0000" fill="#f7d68f" stroke="#163449" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="186.0000,68.0000 257.5000,139.5000 329.0000,68.0000" fill="#f7d68f" stroke="#163449" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="257.5000,282.5000 329.0000,354.0000 329.0000,211.0000" fill="#f7d68f" stroke="#163449" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="43.0000,68.0000 114.5000,139.5000 186.0000,68.0000" fill="#f7d68f" stroke="#163449" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="43.0000,354.0000 138.3333,354.0000 138.3333,258.6667" fill="#bcd1e5" stroke="#163449" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="43.0000,354.0000 138.3333,258.6667 43.0000,258.6667" fill="#bcd1e5" stroke="#163449" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="43.0000,258.6667 138.3333,258.6667 43.0000,163.3333" fill="#bcd1e5" stroke="#163449" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="138.3333,258.6667 138.3333,163.3333 43.0000,163.3333" fill="#bcd1e5" stroke="#163449" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="138.3333,354.0000 233.6667,354.0000 233.6667,258.6667" fill="#bcd1e5" stroke="#163449" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="138.3333,354.0000 233.6667,258.6667 138.3333,258.6667" fill="#bcd1e5" stroke="#163449" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="257.5000,139.5000 257.5000,282.5000 329.0000,211.0000" fill="#f7d68f" stroke="#163449" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="257.5000,139.5000 186.0000,211.0000 257.5000,282.5000" fill="#f7d68f" stroke="#163449" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="114.5000,139.5000 186.0000,211.0000 257.5000,139.5000" fill="#f7d68f" stroke="#163449" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="186.0000,68.0000 114.5000,139.5000 257.5000,139.5000" fill="#f7d68f" stroke="#163449" stroke-width="2" stroke-linejoin="round"/>
+<line x1="43.0000" y1="68.0000" x2="329.0000" y2="354.0000" stroke="#a74425" stroke-width="3.7"/>
+<polygon points="43.0000,68.0000 329.0000,68.0000 329.0000,354.0000 43.0000,354.0000" fill="none" stroke="#163449" stroke-width="3" stroke-linejoin="round"/>
+<text x="385.000" y="42.000" font-size="19" font-family="Arial, Helvetica, sans-serif" font-style="normal" font-weight="bold" fill="#a74425" text-anchor="start">B</text>
+<text x="415.000" y="43.000" font-size="25" font-family="Georgia, 'Times New Roman', serif" font-style="normal" font-weight="normal" fill="#163449" text-anchor="start">Rectangle of ratio 2 to 1</text>
+<polygon points="861.6667,258.6667 766.3333,354.0000 957.0000,354.0000" fill="#bcd1e5" stroke="#163449" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="671.0000,258.6667 575.6667,354.0000 766.3333,354.0000" fill="#bcd1e5" stroke="#163449" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="480.3333,258.6667 385.0000,354.0000 575.6667,354.0000" fill="#bcd1e5" stroke="#163449" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="528.0000,68.0000 528.0000,211.0000 671.0000,68.0000" fill="#f7d68f" stroke="#163449" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="385.0000,211.0000 385.0000,354.0000 528.0000,211.0000" fill="#f7d68f" stroke="#163449" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="957.0000,211.0000 814.0000,211.0000 957.0000,354.0000" fill="#f7d68f" stroke="#163449" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="814.0000,68.0000 671.0000,68.0000 814.0000,211.0000" fill="#f7d68f" stroke="#163449" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="671.0000,68.0000 575.6667,163.3333 671.0000,258.6667" fill="#bcd1e5" stroke="#163449" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="671.0000,68.0000 671.0000,258.6667 766.3333,163.3333" fill="#bcd1e5" stroke="#163449" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="766.3333,163.3333 671.0000,258.6667 861.6667,258.6667" fill="#bcd1e5" stroke="#163449" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="671.0000,258.6667 766.3333,354.0000 861.6667,258.6667" fill="#bcd1e5" stroke="#163449" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="575.6667,163.3333 480.3333,258.6667 575.6667,354.0000" fill="#bcd1e5" stroke="#163449" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="575.6667,163.3333 575.6667,354.0000 671.0000,258.6667" fill="#bcd1e5" stroke="#163449" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="385.0000,68.0000 385.0000,211.0000 528.0000,68.0000" fill="#f7d68f" stroke="#163449" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="385.0000,211.0000 528.0000,211.0000 528.0000,68.0000" fill="#f7d68f" stroke="#163449" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="957.0000,68.0000 814.0000,68.0000 814.0000,211.0000" fill="#f7d68f" stroke="#163449" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="957.0000,68.0000 814.0000,211.0000 957.0000,211.0000" fill="#f7d68f" stroke="#163449" stroke-width="2" stroke-linejoin="round"/>
+<line x1="385.0000" y1="354.0000" x2="671.0000" y2="68.0000" stroke="#a74425" stroke-width="3.7"/>
+<line x1="671.0000" y1="68.0000" x2="957.0000" y2="354.0000" stroke="#a74425" stroke-width="3.7"/>
+<polygon points="385.0000,68.0000 957.0000,68.0000 957.0000,354.0000 385.0000,354.0000" fill="none" stroke="#163449" stroke-width="3" stroke-linejoin="round"/>
+<polygon points="137.0000,393.0000 165.0000,393.0000 165.0000,414.0000 137.0000,414.0000" fill="#bcd1e5" stroke="#163449" stroke-width="1.5" stroke-linejoin="round"/>
+<text x="178.000" y="411.000" font-size="19" font-family="Arial, Helvetica, sans-serif" font-style="normal" font-weight="normal" fill="#38536a" text-anchor="start">9 smaller triangles</text>
+<polygon points="439.0000,393.0000 467.0000,393.0000 467.0000,414.0000 439.0000,414.0000" fill="#f7d68f" stroke="#163449" stroke-width="1.5" stroke-linejoin="round"/>
+<text x="480.000" y="411.000" font-size="19" font-family="Arial, Helvetica, sans-serif" font-style="normal" font-weight="normal" fill="#38536a" text-anchor="start">8 larger triangles</text>
+<text x="823.000" y="411.000" font-size="24" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-weight="normal" fill="#163449" text-anchor="middle">R = 9/8</text>
+</svg>

@@ -38,7 +38,7 @@ $$
 
 All three cases lead to contradictions. This proves the bound. The last two cases exclude tilings satisfying $\Delta<1$. Whether the two quadrilateral shapes can tile at other values of $\Delta$ is a separate geometric question. $\square$
 
-The proof uses exact finite computations. The chapters specify the possible configurations and prove that the lists cover every case needed. The [programs](../../Code/Dyadic-Areas/README.md) generate the finite lists and check the arithmetic directly.
+The proof in Chapters 1–5 uses exact finite computations. A [second proof](Hand/README.md) carries out the reductions and local exclusions by hand. The chapters specify the possible configurations and prove that the lists cover every case needed. The [programs](../../Code/Dyadic-Areas/README.md) generate the finite lists and check the arithmetic directly.
 
 ## Extending a valuation
 

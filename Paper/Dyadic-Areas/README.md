@@ -1,5 +1,7 @@
 # Dyadic areas in a nonrectangular parallelogram
 
+**You Wu**
+
 **[Read the theorem and proof outline](00-theorem.md)** · [Programs and commands](../../Code/Dyadic-Areas/README.md) · [All papers](../README.md)
 
 For a tiling by similar convex pieces other than parallelograms, let $p_i$ be the fractions of the total area. For every additive valuation above two with $\nu(2)=1$,
@@ -10,7 +12,15 @@ $$
 
 The constant is sharp for each tile count $N\ge2$. With rational shares this forces an even denominator somewhere. The [last chapter](06-degree.md) gives a stronger uniform statement about polynomials with integer coefficients.
 
-## How the proof fits together
+## Two proofs
+
+The [proof by hand](Hand/README.md) starts from the valuation extension and ends with the local comparisons for the two quadrilaterals. It is organized into five chapters and ten appendices. No computer search is required in this version.
+
+The [computer-assisted proof](00-theorem.md) follows the route in the table below. A further chapter gives [shorter finite checks](reductions.md) for the two quadrilaterals, with [programs and a list of 24 candidates](../../Code/Dyadic-Areas/Reductions/README.md). The shorter checks use the preceding geometric reductions.
+
+Neither proof has been checked independently in its entirety. The [scope notes](../../Guide/Scope-and-corrections.md) identify corrections to earlier arguments.
+
+## The computer-assisted proof
 
 The digits in an angle sequence give successive interior angles in units of $\pi/8$, up to cyclic shifts and reversal. The word *seven* refers to the angle $7\pi/8$ in a quadrilateral.
 
@@ -25,8 +35,12 @@ The digits in an angle sequence give successive interior angles in units of $\pi
 
 The last two geometric branches use the strict inequality $\Delta<1$. The existence of tilings outside that range is a separate problem.
 
-## Alternative arguments
+## The rectangular case
 
-[Appendix A](A-hand-angle-reduction.md) replaces the integer slice enumeration in §4 of Chapter 1. [Appendix B](B-hand-acute-lemmas.md) proves three local lemmas for the acute case by hand. The other finite checks remain part of the proof.
+For a [rectangle tiled by similar nonrectangles](rectangular-frames.md) the lower bound is $1/2$. It improves to $3/4$ if the aspect ratio is in $\mathbb Q(\sqrt2)$, in particular for a square. Both constants are sharp. The examples give equality for every valuation in the seven-piece construction and for a specified valuation in the ten-piece construction.
+
+## Local alternatives within the computer-assisted proof
+
+[Appendix A](A-hand-angle-reduction.md) replaces the integer slice enumeration in §4 of Chapter 1. [Appendix B](B-hand-acute-lemmas.md) proves three local lemmas for the acute case by hand. These two appendices alone leave other finite checks in this route. The [full hand proof](Hand/README.md) replaces those steps as well.
 
 For two exact degree laws on individual ten-tile lists, see [One quadrilateral, two frames](../../Proofs/Area-Refinements/Area-Contrasts.md).

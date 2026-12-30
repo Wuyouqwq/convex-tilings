@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="473" viewBox="0 0 1000 473" role="img" aria-labelledby="title description">
+<title id="title">Two widths for nine congruent quadrilaterals</title>
+<desc id="description">The caps are blue and the ring is green. Each amber triangle at the bottom touches the wall on a red dashed interval. The two rows have equal height. Their widths are 4 sqrt(3) and 6 + 2 sqrt(3).</desc>
+<rect width="1000" height="473" fill="#fcfbf7"/>
+<text x="44.000" y="44.000" font-size="19" font-family="Arial, Helvetica, sans-serif" font-style="normal" font-weight="bold" fill="#a74425" text-anchor="start">A</text>
+<text x="74.000" y="45.000" font-size="25" font-family="Georgia, 'Times New Roman', serif" font-style="normal" font-weight="normal" fill="#163449" text-anchor="start">Reflected cap</text>
+<text x="411.195" y="45.000" font-size="23" font-family="Georgia, 'Times New Roman', serif" font-style="normal" font-weight="normal" fill="#38536a" text-anchor="end">4√3</text>
+<polygon points="44.0000,269.7987 44.0000,390.0000 203.0000,390.0000 215.2987,368.6980" fill="#bcd1e5" stroke="#163449" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="44.0000,269.7987 215.2987,368.6980 227.5974,347.3961 148.0974,209.6980" fill="#d4e2ef" stroke="#163449" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="44.0000,269.7987 148.0974,209.6980 68.5974,72.0000 44.0000,72.0000" fill="#bfd5e7" stroke="#163449" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="239.8961,368.6980 252.1948,390.0000 411.1948,390.0000 411.1948,269.7987" fill="#bcd1e5" stroke="#163449" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="307.0974,209.6980 227.5974,347.3961 239.8961,368.6980 411.1948,269.7987" fill="#d4e2ef" stroke="#163449" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="411.1948,72.0000 386.5974,72.0000 307.0974,209.6980 411.1948,269.7987" fill="#bfd5e7" stroke="#163449" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="227.5974,347.3961 287.6980,243.2987 150.0000,163.7987 128.6980,176.0974" fill="#87cec4" stroke="#163449" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="386.5974,72.0000 266.3961,72.0000 266.3961,231.0000 287.6980,243.2987" fill="#adddd1" stroke="#163449" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="68.5974,72.0000 128.6980,176.0974 266.3961,96.5974 266.3961,72.0000" fill="#96d1bf" stroke="#163449" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="203.0000,390.0000 252.1948,390.0000 227.5974,347.3961" fill="#f7d68f" stroke="#163449" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="150.0000,163.7987 266.3961,231.0000 266.3961,96.5974" fill="#f7d68f" stroke="#163449" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="44.0000,72.0000 411.1948,72.0000 411.1948,390.0000 44.0000,390.0000" fill="none" stroke="#163449" stroke-width="3" stroke-linejoin="round"/>
+<line x1="203.0000" y1="390.0000" x2="252.1948" y2="390.0000" stroke="#a74425" stroke-width="4.5" stroke-dasharray="9 6"/>
+<circle cx="203.0000" cy="390.0000" r="4.5" fill="#a74425"/>
+<circle cx="252.1948" cy="390.0000" r="4.5" fill="#a74425"/>
+<text x="455.000" y="44.000" font-size="19" font-family="Arial, Helvetica, sans-serif" font-style="normal" font-weight="bold" fill="#a74425" text-anchor="start">B</text>
+<text x="485.000" y="45.000" font-size="25" font-family="Georgia, 'Times New Roman', serif" font-style="normal" font-weight="normal" fill="#163449" text-anchor="start">Half-turned cap</text>
+<text x="956.597" y="45.000" font-size="23" font-family="Georgia, 'Times New Roman', serif" font-style="normal" font-weight="normal" fill="#38536a" text-anchor="end">6 + 2√3</text>
+<polygon points="455.0000,269.7987 455.0000,390.0000 614.0000,390.0000 626.2987,368.6980" fill="#bcd1e5" stroke="#163449" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="455.0000,269.7987 626.2987,368.6980 638.5974,347.3961 559.0974,209.6980" fill="#d4e2ef" stroke="#163449" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="455.0000,269.7987 559.0974,209.6980 479.5974,72.0000 455.0000,72.0000" fill="#bfd5e7" stroke="#163449" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="956.5974,192.2013 956.5974,72.0000 797.5974,72.0000 785.2987,93.3020" fill="#bcd1e5" stroke="#163449" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="956.5974,192.2013 785.2987,93.3020 773.0000,114.6039 852.5000,252.3020" fill="#d4e2ef" stroke="#163449" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="956.5974,192.2013 852.5000,252.3020 932.0000,390.0000 956.5974,390.0000" fill="#bfd5e7" stroke="#163449" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="638.5974,347.3961 698.6980,243.2987 561.0000,163.7987 539.6980,176.0974" fill="#87cec4" stroke="#163449" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="797.5974,72.0000 677.3961,72.0000 677.3961,231.0000 698.6980,243.2987" fill="#adddd1" stroke="#163449" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="479.5974,72.0000 539.6980,176.0974 677.3961,96.5974 677.3961,72.0000" fill="#96d1bf" stroke="#163449" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="614.0000,390.0000 932.0000,390.0000 773.0000,114.6039" fill="#f7d68f" stroke="#163449" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="561.0000,163.7987 677.3961,231.0000 677.3961,96.5974" fill="#f7d68f" stroke="#163449" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="455.0000,72.0000 956.5974,72.0000 956.5974,390.0000 455.0000,390.0000" fill="none" stroke="#163449" stroke-width="3" stroke-linejoin="round"/>
+<line x1="614.0000" y1="390.0000" x2="932.0000" y2="390.0000" stroke="#a74425" stroke-width="4.5" stroke-dasharray="9 6"/>
+<circle cx="614.0000" cy="390.0000" r="4.5" fill="#a74425"/>
+<circle cx="932.0000" cy="390.0000" r="4.5" fill="#a74425"/>
+<polygon points="113.0000,425.0000 141.0000,425.0000 141.0000,446.0000 113.0000,446.0000" fill="#bcd1e5" stroke="#163449" stroke-width="1.5" stroke-linejoin="round"/>
+<text x="154.000" y="443.000" font-size="19" font-family="Arial, Helvetica, sans-serif" font-style="normal" font-weight="normal" fill="#38536a" text-anchor="start">End caps</text>
+<polygon points="316.0000,425.0000 344.0000,425.0000 344.0000,446.0000 316.0000,446.0000" fill="#87cec4" stroke="#163449" stroke-width="1.5" stroke-linejoin="round"/>
+<text x="357.000" y="443.000" font-size="19" font-family="Arial, Helvetica, sans-serif" font-style="normal" font-weight="normal" fill="#38536a" text-anchor="start">Ring</text>
+<polygon points="478.0000,425.0000 506.0000,425.0000 506.0000,446.0000 478.0000,446.0000" fill="#f7d68f" stroke="#163449" stroke-width="1.5" stroke-linejoin="round"/>
+<text x="519.000" y="443.000" font-size="19" font-family="Arial, Helvetica, sans-serif" font-style="normal" font-weight="normal" fill="#38536a" text-anchor="start">Equilateral fillers</text>
+<line x1="745.0000" y1="439.0000" x2="775.0000" y2="439.0000" stroke="#a74425" stroke-width="3.6" stroke-dasharray="9 6"/>
+<text x="786.000" y="443.000" font-size="19" font-family="Arial, Helvetica, sans-serif" font-style="normal" font-weight="normal" fill="#38536a" text-anchor="start">Wall contact</text>
+</svg>

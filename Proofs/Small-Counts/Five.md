@@ -1,4 +1,6 @@
-# Five copies exclude every nonorthogonal prototype
+# Five copies and a nonorthogonal prototile
+
+This is the proposed exclusion for simple polygons. See [the status of the five-copy argument](../../Guide/Scope-and-corrections.md).
 
 Use the notation and lemmas of [Foundations](Foundations.md). Assume the five congruent tiles are nonorthogonal. We first determine the uncancelled angles and then derive a contradiction from four paths of length one.
 

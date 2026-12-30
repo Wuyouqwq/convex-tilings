@@ -1,45 +1,42 @@
-# 凸分割与相似铺砌
+# 凸分割
 
-**Wuyouqwq** · [English](README.md) · [三篇论文](Paper/README.md) · [专题索引](Proofs/README.md) · [复算说明](Code/Dyadic-Areas/README.md) · [引用](citation.bib)
+**You Wu** · [English](README.md#english) · [成果总表](Results/README.md) · [论文](Paper/README.md) · [复算程序](Code/README.md)
 
-把矩形分成奇数个全等凸块，每块还能是什么形状？如果放宽为相似，允许各块大小不同，面积又能接近到什么程度？
+把矩形分成奇数个全等凸块，能不能有一块不是矩形？**不能。** 每块的边还必须与外框平行。把外框换成平行四边形，得到的也都是与外框同向的平行四边形。
 
-![从左到右依次为五个全等矩形、达到面积比下界的三个等腰直角三角形、达到二进界的三块斜框铺法。](Figures/three-tilings.svg)
+如果只要求各块相似，大小可以不同，问题就变了。最大块和最小块的面积能有多接近？把外框的面积记作一，各块面积的分母又有什么限制？
 
-## 一、奇数个全等凸块的刚性
+### 三个主结果
 
-**任意矩形分成奇数个全等凸块，每块都是边平行于外框的矩形。** 允许翻面、部分共边和 T 形接缝。
+下表后两行中，$p_i$ 表示第 $i$ 块占外框的面积比例，各块是彼此相似的凸集，且都不是平行四边形。全文允许翻面、局部共边和 T 形接缝。
 
-先读[方向标号短证](Paper/Odd-Congruent-Tilings/odd-rigidity.md)。[完整论文](Paper/Odd-Congruent-Tilings/README.md)还刻画了固定块数下正方形原型空间的连续分支。若允许更换矩形外框，凡能全等铺成某个矩形的凸砖，都能用十二块全等副本铺成某个矩形，且十二是最小的通用块数。
+| 问题 | 结论 | 证明 |
+| --- | --- | --- |
+| 奇数块全等分割 | 平行四边形分成奇数个全等凸块，每块必为与外框同向的平行四边形。 | [矩形短证](Paper/Odd-Congruent-Tilings/odd-rigidity.md) · [一般平行四边形](Paper/Odd-Congruent-Tilings/parallelograms.md) |
+| 面积相差多少 | 对任意平行四边形，若 $N=2m+1\ge3$，则 $\max p_i/\min p_i\ge 1+1/m^2$。只有三块等腰直角三角形才可能取等。 | [下界与等号](Paper/Area-Gaps/README.md) · [逼近等面积的构造](Paper/Area-Gaps/09-staircases.md) |
+| 二进面积界 | 外框为非矩形的平行四边形时，对面积比例所生成的域上每个满足 $\nu(2)=1$ 的赋值，都有 $\Delta=-\min_i\nu(p_i)\ge1$。每个 $N\ge2$ 都可取等。 | [纯手证](Paper/Dyadic-Areas/Hand/README.md) · [计算机辅助证明](Paper/Dyadic-Areas/00-theorem.md) |
 
-[问题背景与文献](Paper/Odd-Congruent-Tilings/references.md) · [原型空间与连续选铺](Proofs/Prototile-Spaces/README.md) · [可铺块数与尺寸](Proofs/Tiling-Spectra/README.md)
+最后一条对块数没有奇偶限制。特别地，如果各块面积比例都是有理数，至少有一个最简分母是偶数。若改用矩形外框，砖为相似的非矩形凸块，则锐界降到 $1/2$。框比属于 $\mathbb Q(\sqrt2)$ 时，包括正方形在内，锐界为 $3/4$。见[矩形情形](Paper/Dyadic-Areas/rectangular-frames.md)。
 
-## 二、奇数块相似铺砌离等面积有多远
+### 从主问题往下读
 
-设一个平行四边形由 $N$ 个相似凸块铺成，原型不是平行四边形。外框可以是矩形。记面积份额为 $p_i$，最大与最小面积之比为 $R$。对任意块数都有 $1/2\in\mathbb Z[p_1,\ldots,p_N]$。若 $N\ge3$ 为奇数，则
+- **什么形状能铺正方形？** 按相似归类，所有可铺原型的[闭包](Paper/Odd-Congruent-Tilings/closure.md)由一个球面、一条两端接在球面上的弧和一个孤立点组成。孤立点是 Reid 四边形，它铺正方形[最少需要 126 块](Paper/Odd-Congruent-Tilings/reid.md)。
+- **为什么是十二块？** 凡是能全等铺成某个平行四边形的凸块，都能用十二块铺成某个平行四边形。允许每种砖另选外框，十二是最小的统一块数。见[四边形分类与一般凸块推论](Paper/Odd-Congruent-Tilings/oblique-frames.md)、[斜框五边形排除](Paper/Odd-Congruent-Tilings/oblique-pentagons.md)和[复算程序](Code/Oblique-Frames/README.md)。
+- **奇数面积与三倍角。** 只要求指定相似砖的整数面积之和为奇数，还可以允许额外的补片。把正六边形分成三个全等五边形，[单取其中一枚](Paper/Odd-Area/triple-angle.md)也能作补片。给定一个完整的正六边形，[能分别用四块和六块补成矩形的砖只有一种](Paper/Odd-Area/hexagon.md)。另见[单枚中心对称补片](Paper/Odd-Area/One-Filler.md)、[四个正三角形内孔](Paper/Odd-Area/triangular-holes.md)和[其余奇数倍角](Proofs/Polygon-Constraints/Odd-Multipliers.md)。
+- **两种大小。** 面积比为 $1:2$、$1:3$ 或 $1:5$ 时，可以[完整刻画两种砖各能取多少块](Paper/Area-Gaps/two-sizes.md)。换成等腰直角三角形，[锐界的等号块数](Paper/Area-Gaps/pell.md)依次为 $3,17,99,577,\ldots$，由佩尔方程给出。另见[固定直角三角形后的估计](Paper/Area-Gaps/refinements.md)。
 
-$$
-R-1\ge\frac4{(N-1)^2}.
-$$
+### 擦掉接缝，还能复原吗？
 
-等号恰在三块等腰直角三角形、面积份额为 $1/2,1/4,1/4$ 时成立。能否进一步给出统一的 $c/N$ 正下界？[镜像阶梯实铺](Paper/Area-Gaps/09-staircases.md)给出否定答案。矩形和非矩形平行四边形中分别存在奇数块数序列，使 $N(R-1)\to0$，每幅铺法只需两种面积。最优渐近阶仍然未知。
+![两幅正方形分割，中央三块砖转过了直角。](Figures/same-distances.svg)
 
-[主定理](Paper/Area-Gaps/00-theorem.md) · [证明目录](Paper/Area-Gaps/README.md) · [固定框、薄框与特定原型](Proofs/Area-Refinements/README.md)
+两幅图各有 27 块。知道所有重心的位置，就能复原整个正方形和每一条接缝。只知道全部 351 个重心间距离，连同每个距离出现的次数，却分不清这两幅图。
 
-## 三、非矩形平行四边形的二进面积界
+[重心复原](Paper/Odd-Squares/Centers.md) · [等距多重集](Paper/Odd-Squares/Distances.md) · [为何首次非网格是 27 块](Paper/Odd-Squares/Grids.md) · [为何到 135 块才可能转不回去](Paper/Odd-Squares/Turns.md)
 
-沿用第二篇的原型条件，限定外框为非矩形平行四边形。对面积份额域上任一满足 $\nu(2)=1$ 的加法赋值，均有
+### 查阅与复算
 
-$$
-\Delta=-\min_i\nu(p_i)\ge1.
-$$
+英文正文分为[五篇长文](Paper/README.md)和[七组专题证明](Proofs/README.md)。[成果总表](Results/README.md)按十四个方向组织 308 个专题，共收录 7,118 条陈述与例子、4,130 条证明思路与中间步骤、377 个研究或核验问题。表中包含条件结论、计算记录和已有答案的问题。
 
-每个 $N\ge2$ 均可取等。若面积份额全为有理数，至少一个最简分母为偶数。固定 $N$ 后，对所有可实现面积清单用同一个整系数多项式表示 $2^{-n}$，所需最小总次数为 $n+O_N(1)$。
+[程序与复算说明](Code/README.md)列出各项计算的范围，包括[二进面积界的缩短计算](Paper/Dyadic-Areas/reductions.md)。[勘误与适用范围](Guide/Scope-and-corrections.md)说明哪些结论仍需补证或复核。这些研究稿中的长证明尚未全部独立通核。研究、英文整理与核验程序的编写使用了 AI 工具。
 
-[主证明](Paper/Dyadic-Areas/README.md)将问题归约到三种角序，两种四边形使用[精确有限计算](Code/Dyadic-Areas/README.md)。其中[五边形禁铺](Paper/Dyadic-Areas/02-pentagons.md)有独立几何证明，适用于包括矩形在内的所有平行四边形。
-
-[赋值定理](Paper/Dyadic-Areas/00-theorem.md) · [最佳次数](Paper/Dyadic-Areas/06-degree.md) · [同一原型的两幅十块铺法](Proofs/Area-Refinements/Area-Contrasts.md)
-
-## 专题与边界
-
-还有[面积域与分母谱](Proofs/Area-Fields/README.md)、[小块数条带](Proofs/Small-Counts/README.md)、[多边形限制](Proofs/Polygon-Constraints/README.md)及[其他推广](Proofs/Extensions/README.md)。其中五块一般多边形和七块正交多边形给出完整条带证明。七块非正交和九块部分收录已证的必要条件。各文中的条件命题保留所需前提。
+[参考文献](Paper/Odd-Congruent-Tilings/references.md)列出相关工作。与 Yubei Xiang 合作的矩形奇数分割研究见[三倍角一章](Paper/Odd-Area/triple-angle.md)的说明。引用时可使用[各篇的 BibTeX](citation.bib)，或注明条目编号和提交版本。

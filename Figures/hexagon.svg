@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="474" viewBox="0 0 920 474">
+<title>Four congruent trapezoids and a repeatable pair</title>
+<rect width="920" height="474" fill="#fcfcf9"/>
+<g stroke="#193e4a" stroke-width="2.5" stroke-linejoin="round">
+<polygon points="271.205,385.205 471.205,385.205 571.205,212.000 471.205,38.795 271.205,38.795 171.205,212.000" fill="#f9faf5"/>
+<polygon points="571.205,212.000 694.410,212.000 694.410,38.795 471.205,38.795" fill="#91c6c4"/>
+<polygon points="471.205,385.205 694.410,385.205 694.410,212.000 571.205,212.000" fill="#c2e2dc"/>
+<polygon points="271.205,38.795 48.000,38.795 48.000,212.000 171.205,212.000" fill="#c2e2dc"/>
+<polygon points="171.205,212.000 48.000,212.000 48.000,385.205 271.205,385.205" fill="#91c6c4"/>
+<polygon points="694.410,385.205 867.615,385.205 867.615,262.000 694.410,162.000" fill="#edbd78"/>
+<polygon points="867.615,38.795 694.410,38.795 694.410,162.000 867.615,262.000" fill="#f7dab0"/>
+</g>
+<g fill="#193e4a" font-family="Georgia,serif" text-anchor="middle" font-size="22">
+<text x="371.205" y="220">side 2</text>
+<path d="M51.000,399 v8 H691.410 v-8" fill="none" stroke="#193e4a" stroke-width="1.4"/>
+<text x="371.205" y="440">four congruent trapezoids</text>
+<path d="M697.410,399 v8 H864.615 v-8" fill="none" stroke="#193e4a" stroke-width="1.4"/>
+<text x="781.013" y="440">two more</text>
+</g>
+</svg>

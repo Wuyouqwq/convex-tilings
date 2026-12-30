@@ -1,6 +1,6 @@
 # Polygon constraints in finite tilings
 
-The four papers below study what can be recovered from a finite tiling when the lengths, the angles or the number of pieces are allowed to vary. Two distinctions recur throughout. An angle may occur twice at different positions of a tile. Also, an edge of one tile can be covered by several shorter edges of its neighbors.
+The papers below study what can be recovered from a finite tiling when the lengths, the angles or the number of pieces are allowed to vary. Two distinctions recur throughout. An angle may occur twice at different positions of a tile. Also, an edge of one tile can be covered by several shorter edges of its neighbors.
 
 | Paper | Question | Main device |
 | --- | --- | --- |
@@ -8,6 +8,10 @@ The four papers below study what can be recovered from a finite tiling when the 
 | [Pentagons in a convex quadrilateral](Pentagon-Obstructions.md) | How far can a common cyclic angle order constrain the boundary? | Counts of triple junctions, endpoint weights and synchronized lengths |
 | [Small dissections and area rigidity](Small-Dissections.md) | Which frames admit a small number of pentagons, and when is a realization unique? | The contact graph, explicit coordinate families and a second-moment argument |
 | [Similar pentagons cut from rectangles](Truncations.md) | What do the cut and the range of scales tell us? | Forced contacts, signed area and polynomial minors |
+| [The third edge moment](Third-Moment.md) | What can one deduce from a single boundary tile? | A length-weighted moment and an inequality for adjacent angles |
+| [Why three is special](Odd-Multipliers.md) | Which odd angle multipliers force rectangular tiles? | Closure, a five-piece dissection and a diagonal cut |
+
+The [scope notes](../../Guide/Scope-and-corrections.md) distinguish direct constructions from classifications that still depend on finite exclusions.
 
 ## Conventions
 

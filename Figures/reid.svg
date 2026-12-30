@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="660" height="310" viewBox="0 0 660 310">
+<title>One unit edge forces six copies of Reid's tile</title>
+<rect width="100%" height="100%" fill="#fcfbf7"/>
+<polygon points="18.00000,21.28571 18.00000,288.71429 107.14286,288.71429 196.28571,199.57143" stroke="#163449" fill="#9bd7d4" stroke-width="1.8" stroke-linejoin="round"/>
+<text x="84.857" y="206.571" text-anchor="middle" font-size="24" font-family="Georgia,serif" fill="#163449">1</text>
+<polygon points="107.14286,288.71429 374.57143,288.71429 374.57143,199.57143 285.42857,110.42857" stroke="#163449" fill="#f3e2bd" stroke-width="1.8" stroke-linejoin="round"/>
+<text x="285.429" y="228.857" text-anchor="middle" font-size="24" font-family="Georgia,serif" fill="#163449">2</text>
+<polygon points="196.28571,199.57143 285.42857,110.42857 285.42857,21.28571 18.00000,21.28571" stroke="#163449" fill="#bfcfea" stroke-width="1.8" stroke-linejoin="round"/>
+<text x="196.286" y="95.143" text-anchor="middle" font-size="24" font-family="Georgia,serif" fill="#163449">3</text>
+<polygon points="552.85714,21.28571 285.42857,21.28571 285.42857,110.42857 374.57143,199.57143" stroke="#163449" fill="#f1b9a7" stroke-width="1.8" stroke-linejoin="round"/>
+<text x="374.571" y="95.143" text-anchor="middle" font-size="24" font-family="Georgia,serif" fill="#163449">4</text>
+<polygon points="463.71429,110.42857 374.57143,199.57143 374.57143,288.71429 642.00000,288.71429" stroke="#163449" fill="#cbe0bd" stroke-width="1.8" stroke-linejoin="round"/>
+<text x="463.714" y="228.857" text-anchor="middle" font-size="24" font-family="Georgia,serif" fill="#163449">5</text>
+<polygon points="642.00000,288.71429 642.00000,21.28571 552.85714,21.28571 463.71429,110.42857" stroke="#163449" fill="#eed3a8" stroke-width="1.8" stroke-linejoin="round"/>
+<text x="575.143" y="117.429" text-anchor="middle" font-size="24" font-family="Georgia,serif" fill="#163449">6</text>
+</svg>

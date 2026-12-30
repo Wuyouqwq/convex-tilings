@@ -13,7 +13,7 @@
 | Equal arms | $c=d$, $a>b>0$, $a^2+b^2=2c^2$ | Exactly $m(a+b)\times n(a+b)$ with $4mn$ tiles |
 | Reid | $(3,1,\sqrt2,2\sqrt2)$ | Both dimensions integral, minimum six tiles, eight impossible |
 
-Here $m,n$ are positive integers. The Reid tile admits a square tiling of order 126. The table gives necessary restrictions on Reid rectangles, without claiming they are sufficient.
+Here $m,n$ are positive integers. The Reid tile admits a square tiling of order 126. [The seven-unit strip](reid.md) proves that this is the least possible order. The table gives necessary restrictions on Reid rectangles, without claiming they are sufficient.
 
 Write $F$ for area and $J$ for a right angle. Splitting along $AB$ and projecting on the sides at $A$ gives
 

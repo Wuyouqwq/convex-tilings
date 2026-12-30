@@ -2,6 +2,8 @@
 
 [Contents](README.md) · [Next — Boundary identities](01-boundary.md)
 
+The later chapters distinguish [fixed shapes and varying frames](refinements.md). For isosceles right triangles in a rectangle, the [sharp inequality and equality counts](pell.md) lead to the Pell equation. The [two-size problem](two-sizes.md) instead prescribes a ratio and asks which multiplicities are possible.
+
 ## 1. The problem and the results
 
 Let $P$ be a nondegenerate parallelogram, including the case of a rectangle. A tiling is a finite cover of $P$ by compact convex sets with nonempty, pairwise disjoint interiors. All tiles are similar to one prototile $T$. We allow reflections, T-junctions and contacts along proper subsegments of edges. There are no holes or supplementary tiles. Write $s_i>0$ for the linear factors and put

@@ -1,10 +1,20 @@
-# Three questions about convex tilings
+# Convex tilings
+
+**You Wu**
 
 Start with a rectangle cut into an odd number of congruent convex pieces. Which shapes can occur? Now allow the copies to have different sizes. How close can their areas be, and what arithmetic constraints survive? The papers below address these questions with different hypotheses. Each can be read independently.
 
 Throughout, tiles cover the frame and have disjoint interiors. Reflections, partial edge contacts and T-junctions are allowed. Write $N$ for the number of tiles and $p_i$ for the area of tile $i$ divided by the frame area.
 
-## Short route through the results
+## Papers and companion chapters
+
+1. [Odd congruent tilings and the prototile space of the square](Odd-Congruent-Tilings/README.md). Start with a short proof for a rectangle, or read the [parallelogram argument](Odd-Congruent-Tilings/parallelograms.md). Further chapters treat [Reid's tile](Odd-Congruent-Tilings/reid.md), the [closure over all orders](Odd-Congruent-Tilings/closure.md) and [oblique frames](Odd-Congruent-Tilings/oblique-frames.md).
+2. [Area gaps](Area-Gaps/README.md). The general lower bound, nearly equal constructions, [fixed shapes](Area-Gaps/refinements.md), [equality and the Pell equation](Area-Gaps/pell.md), and [two prescribed areas](Area-Gaps/two-sizes.md).
+3. [Dyadic areas](Dyadic-Areas/README.md). A [proof by hand](Dyadic-Areas/Hand/README.md), a [computer-assisted proof](Dyadic-Areas/00-theorem.md), [shorter finite checks](Dyadic-Areas/reductions.md) and the [different bounds for rectangles](Dyadic-Areas/rectangular-frames.md).
+4. [Odd area and rotational symmetry](Odd-Area/README.md). How to allow unrelated fillers and why a [pentagon cut from a hexagon](Odd-Area/triple-angle.md) works.
+5. [What can be recovered from an odd tiling of a square?](Odd-Squares/README.md) Grid orders, square turns, reconstruction from centers and a pair of tilings with identical distance lists.
+
+## Three basic theorems
 
 | Start here | Frame and tiles | Main conclusion |
 |---|---|---|
@@ -34,7 +44,7 @@ For the upper examples, go directly to [the long seam](Area-Gaps/08-diameter.md)
 
 ### 3. Valuations and the remaining angle sequences
 
-Start with [the main theorem and valuation extension](Dyadic-Areas/00-theorem.md). Assuming the bound fails, [the angle reduction](Dyadic-Areas/01-angle-reduction.md) leaves three cyclic angle sequences, written in units of $\pi/8$.
+For the noncomputational route, start with the [five chapters and ten appendices of the hand proof](Dyadic-Areas/Hand/README.md). For the computational route, start with [the main theorem and valuation extension](Dyadic-Areas/00-theorem.md). Assuming the bound fails, [the angle reduction](Dyadic-Areas/01-angle-reduction.md) leaves three cyclic angle sequences, written in units of $\pi/8$.
 
 - [The pentagon](Dyadic-Areas/02-pentagons.md) is excluded geometrically, even for a rectangular frame.
 - [The common quadrilateral argument](Dyadic-Areas/03-quadrilaterals.md) supplies the restrictions used in both remaining branches. Read [the acute case](Dyadic-Areas/04-acute.md) with its [local checks](Dyadic-Areas/07-acute-checks.md), and [the seven case](Dyadic-Areas/05-seven.md) with its [finite checks](Dyadic-Areas/08-seven-checks.md). These branches rule out violations of the bound. They leave open whether the shapes can tile at other valuation levels.
