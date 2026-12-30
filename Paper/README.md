@@ -13,6 +13,10 @@ Throughout, tiles cover the frame and have disjoint interiors. Reflections, part
 3. [Dyadic areas](Dyadic-Areas/README.md). A [proof by hand](Dyadic-Areas/Hand/README.md), a [computer-assisted proof](Dyadic-Areas/00-theorem.md), [shorter finite checks](Dyadic-Areas/reductions.md) and the [different bounds for rectangles](Dyadic-Areas/rectangular-frames.md).
 4. [Odd area and rotational symmetry](Odd-Area/README.md). How to allow unrelated fillers and why a [pentagon cut from a hexagon](Odd-Area/triple-angle.md) works.
 5. [What can be recovered from an odd tiling of a square?](Odd-Squares/README.md) Grid orders, square turns, reconstruction from centers and a pair of tilings with identical distance lists.
+6. [How reflections change the area gap in a rectangle](Filled-Area-Gaps/README.md). An inverse square becomes an inverse fourth power. See also the [law for actual directions](Filled-Area-Gaps/01-directions.md) and [two commensurable scales](Filled-Area-Gaps/03-two-scales.md).
+7. [Odd tilings with centrally symmetric fillers](Central-Fillers/README.md). The sharp angle grid, the first counterexamples, a $120^\circ$ sufficient condition and [up to six separated interior holes](Central-Fillers/holes.md).
+8. [Integer polynomials in the areas of similar tiles](Area-Polynomials/README.md). The cost of choosing one formula for every tiling. Compare [individual lists](Area-Polynomials/02-degrees.md), [uniform degrees](Area-Polynomials/09-uniform.md) and [four targets by hand](Area-Polynomials/10-four-by-hand.md).
+9. [How many pairs of congruent rectangles can be merged?](Rectangle-Pairing/README.md) Positive density away from the domino ratio and matching bounds in the exceptional case.
 
 ## Three basic theorems
 

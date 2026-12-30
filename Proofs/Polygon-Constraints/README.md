@@ -4,6 +4,9 @@ The papers below study what can be recovered from a finite tiling when the lengt
 
 | Paper | Question | Main device |
 | --- | --- | --- |
+| [All convex quadrilaterals and triangles](All-Quadrilaterals.md) | Can a congruent convex pentagon tile any such frame? | The full angle classification and length exclusions, including the nonparallel case |
+| [The angle threshold](Obtuse.md) | Without acute corners, how many $135^\circ$ angles are needed? | Eight supporting directions and the classification with four critical angles |
+| [Two neighboring odd multipliers](Adjacent-Multipliers.md) | Why do five and seven together force rectangles? | Monotone edge increments, with two optimal scalar tests |
 | [Net angles and bounds on the number of sides](Net-Angles.md) | Which angle variables are determined by junctions in an orthogonal region? | Cancellation of reflex deficits, positive angle counts and separation of repeated edge sequences |
 | [Pentagons in a convex quadrilateral](Pentagon-Obstructions.md) | How far can a common cyclic angle order constrain the boundary? | Counts of triple junctions, endpoint weights and synchronized lengths |
 | [Small dissections and area rigidity](Small-Dissections.md) | Which frames admit a small number of pentagons, and when is a realization unique? | The contact graph, explicit coordinate families and a second-moment argument |

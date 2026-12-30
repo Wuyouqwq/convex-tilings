@@ -29,3 +29,9 @@ An ordinary regular hexagon splits into three congruent pentagons. Can just one 
 The [equilateral triangle constructions](triangular-holes.md) show why the parity of the rotational order matters. There is a construction with 21 congruent tiles and four strictly interior triangular holes. Its minimality over all possible prototiles remains unsettled here.
 
 For a fixed regular hexagon, [one trapezoid works for both four and six copies](hexagon.md). It is unique up to congruence. Once the initial four are in place, each additional pair forms a strip.
+
+## Which hypothesis changes the answer?
+
+* **Arithmetic.** For similar targets with rectangular fillers, the [ring test](Ring.md) treats arbitrary real area shares. The converse question of writing $1/2$ as a polynomial leads to [exact degrees](../Area-Polynomials/README.md).
+* **Symmetry.** For congruent targets the [centrally symmetric case](../Central-Fillers/README.md) gives an angle threshold and constructions. In the [triple-angle proof](triple-angle.md) minimality of one denominator now lets us use a single matching of lengths. Compare [five and seven together](../../Proofs/Polygon-Constraints/Adjacent-Multipliers.md).
+* **Counts.** The [blue triangles](Blue-Triangles.md) give every count for a fixed unit base with equilateral fillers. With [one regular hexagon in a prescribed rectangle](hexagon-counts.md) we may choose the similar prototile. Requiring the hexagon to be [strictly inside](hexagon-interior.md) changes the answer.

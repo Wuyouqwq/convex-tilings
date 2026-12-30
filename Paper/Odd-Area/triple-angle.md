@@ -20,7 +20,7 @@ Then **every piece is a rectangle parallel to the frame**.
 
 The fillers may touch one another or the frame. Their sizes and the orders $r$ may vary. Only the areas of the designated tiles enter the arithmetic hypothesis. In particular, the theorem applies to an odd number of congruent tiles. It also applies if their linear scales can be normalized to positive integers $s_i$ of odd sum, since $\sum s_i^2\equiv\sum s_i\pmod2$. The area formulation also allows, for example, areas in ratio $1:2$, for which the two linear scales have irrational ratio.
 
-For classes 1 and 2 alone, [the proof by recovering right angles](Rotation.md) gives this conclusion. To include class 3 we will make two passes through the angle equations. The first finds a solution whose denominators divide three times a power of two. The second uses that solution to show that **each** piece closes after the triple-angle change. Summing over the entire tiling would give closure automatically, so the passage to individual pieces is crucial.
+For classes 1 and 2 alone, [the proof by recovering right angles](Rotation.md) gives this conclusion. For the larger class we will use the geometry of the hexagon twice. It suggests a change of direction under which every piece ought to close, and it tells us what to charge for a turn in the wrong sense. The point is to prove closure for each piece separately. For their sum it follows at once by cancellation.
 
 ## 2. A pentagon and the regions swept out by its translates
 
@@ -167,11 +167,31 @@ f_P(s)=0\quad\text{for every piece and every label }s.
 \tag{1}
 $$
 
-This identity holds for **every** admissible pair $(x,q)$. We use it twice with quite different choices of $q$.
+This identity holds for **every** admissible pair $(x,q)$.
 
-## 6. First pass. Four distinguished sides
+## 6. Four distinguished sides
 
-Choose any rational solution $x$ and let $q$ be the square of the least common multiple of three and all odd parts of the denominators of $x$. This gives an admissible pair. Retain just the integer labels, replacing $0,1,2,3$ by steps of their actual lengths pointing east, north, west and south. Replace other steps by zero. Equation (1) closes each walk.
+Which multiplier should we use? We want $q=-3$, but we do not yet know that there is an $x$ for which this choice works. Take the **least** positive integer $d$ such that
+
+$$
+d\equiv3\pmod{12},\qquad d x\in\mathbb Z[1/2]^s
+\quad\text{for some } x\in V,
+$$
+
+where $s$ is the number of turns. Such integers exist. If $u$ is the odd part of a common denominator of a rational solution, $3u^2$ will do. Set $q=-d$.
+
+For this fixed $d$ we may choose $x$ as close to the true turns $\alpha$ as we please. Indeed, the vector space parallel to $V$ has a basis of integral vectors. Starting with any solution allowed above, write the difference to $\alpha$ in this basis and approximate the coefficients by dyadic rationals.
+
+Here is how close we want to be. For each pair of sides of a piece, let $L$ denote the sum of the intervening turns, read in boundary order. Choose $x$ so that
+
+$$
+-3L(x)\equiv2\pmod4\quad\Longrightarrow\quad
+-3L(\alpha)\equiv2\pmod4 .
+$$
+
+This merely avoids new coincidences. Whenever the congruence fails at $\alpha$, it fails throughout a neighborhood of $\alpha$, and there are only finitely many pairs. The condition will come into play once we know that $d=3$.
+
+Retain just the integer labels, replacing $0,1,2,3$ by steps of their actual lengths pointing east, north, west and south. Replace other steps by zero. Equation (1) closes each walk.
 
 Integrating the steps on the tiling graph gives single-valued coordinates $(X,Y)$ by the same cycle argument as in §3. The frame stays fixed. The signed area of each resulting walk is
 
@@ -235,21 +255,13 @@ $$
 
 The factor three has two roles. It allows a half-turn label to cost $2/3$, which gives four on six equal blocks, and it clears the only possible odd factor in the denominators of the new solution.
 
-## 8. Second pass. Return to the actual directions
+## 8. Return to the actual directions
 
-The homogeneous system parallel to $V$ has a basis of integral vectors $v_1,\ldots,v_d$, by rational elimination and clearing denominators. Express the difference between the actual turns and (2) as
+Equation (2) exhibits a solution for which $d=3$ works. By minimality we have been using $q=-3$ all along.
 
-$$
-\alpha-y=\sum_{j=1}^d c_jv_j.
-$$
+On any one piece, split sides if necessary and match equal lengths in opposite labels by (1). For each matched pair, the intervening turns satisfy $-3L(x)\equiv2\pmod4$. Our choice of $x$ in §6 ensures that the same is true of the actual turns. Thus the matched lengths cancel when the true directions are multiplied by $-3$. Every piece closes, and the criterion of §3 finishes the proof. $\square$
 
-Choose dyadic rationals $c_{j,n}\to c_j$ and set $x^{(n)}=y+\sum_j c_{j,n}v_j$. These solutions belong to $V$, converge to $\alpha$ and have entries in $\mathcal D$. If $d=0$, simply take $x^{(n)}=y=\alpha$.
-
-Apply (1) to each $x^{(n)}$ with the **same multiplier $q=-3$**. It is congruent to one modulo four and clears all the factors of three in the denominators. This time keep every label, directing a step of its true length along the corresponding point of the direction circle. Opposite-label balance closes each piece separately.
-
-On a fixed piece rotate this closed walk so its first side points in the direction $-3\theta_1$, where $\theta_1$ is the actual direction of that side. The successive turns are $-3x_j^{(n)}$ in right-angle units. Passing to the limit through the finite list of sides gives precisely the walk with every true direction multiplied by $-3$. It closes. Applying the closure criterion of §3 finishes the proof. $\square$
-
-The proof separates two uses of geometry. The signed area in the first pass merely locates four sides on a single target. The final height argument applies to every piece, with no similarity or symmetry hypotheses of its own.
+There is another way to arrange the argument. Begin with any admissible pair. Once (2) is known, approximate $\alpha$ by points of $V$ with coordinates in $\mathcal D$, using the integral basis as in §6 and starting at $y$. Apply (1) anew with $q=-3$ at each of these points. Rotate each closed walk so that its first side has the desired direction. In the limit the successive turns are the true turns multiplied by $-3$, and closure persists. Choosing the least $d$ saves this second application of the cancellation lemma.
 
 ## 9. Four changes to the hypotheses
 

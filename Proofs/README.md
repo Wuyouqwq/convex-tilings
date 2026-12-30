@@ -6,6 +6,15 @@ Start with the [main papers](../Paper/README.md) for the central theorems. The q
 
 For a short proof that does not assume congruence, see [the third edge moment](Polygon-Constraints/Third-Moment.md). Its [odd-multiplier counterpart](Polygon-Constraints/Odd-Multipliers.md) includes the sharp five-piece example.
 
+| Question | Where to start |
+|---|---|
+| How far must labelled tiles travel? | [Shortest motions](Prototile-Spaces/Shortest-Motions.md) compares two grids. |
+| Can a pentagon tile a quadrilateral in congruent copies? | [The full exclusion](Polygon-Constraints/All-Quadrilaterals.md) applies to all convex quadrilateral and triangular frames. |
+| When do angle tests alone suffice? | [Neighboring odd multipliers](Polygon-Constraints/Adjacent-Multipliers.md) and [the sharp $135^\circ$ threshold](Polygon-Constraints/Obtuse.md) assume no similarity. |
+| How many independent quantities can the geometry encode? | [The shape field](Area-Fields/Shape-Fields.md) and [two parameters for area lists](Area-Fields/Dimension.md). |
+| When are coordinate reflections enough to force a box? | [Odd primes and nine](Extensions/Fixed-Axes.md). |
+| Can an entire plane tiling have just one exception? | [One T-junction or one heptagon](Extensions/Fair-Hexagons.md), and a separate [local obstruction for cyclic quadrilaterals](Extensions/Cyclic-Quadrilaterals.md). |
+
 ## Can a changing shape be realized by continuously moving the tiles?
 
 [Prototile spaces](Prototile-Spaces/README.md) studies the difference between choosing a shape and choosing an arrangement of its copies. In a $12\times6$ rectangle with twelve tiles, a chain of shapes admits a continuous choice of tiling near every point, yet no choice works on the entire chain. The [continuous selection criterion](Prototile-Spaces/Continuous-Sections.md) reduces the question on these chains to tiling by a rectangle. For a different notion of freedom, [local retilings](Prototile-Spaces/Local-Retilings.md) counts exactly $2^k$ arrangements of a finite patch containing $k$ complete cells in the specified equal-arm grid. The patch count assumes that grid.

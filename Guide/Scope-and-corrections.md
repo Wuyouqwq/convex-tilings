@@ -90,6 +90,10 @@ The [triple-angle argument](../Paper/Odd-Area/triple-angle.md) allows copies of 
 
 Closing up after a change of direction is weaker than balancing lengths on each line of directions. Cut a square along its diagonal. Both triangles still close when every edge angle is multiplied by $-7$, even though their original sides cannot cancel in opposite pairs. The [classification for odd multipliers](../Proofs/Polygon-Constraints/Odd-Multipliers.md) concerns closure.
 
+The proof chooses the smallest admissible denominator before matching lengths. Section 8 also gives the limiting argument if one prefers to choose the multiplier after solving the angle equations. [Neighboring odd multipliers](../Proofs/Polygon-Constraints/Adjacent-Multipliers.md) require two closure conditions on every piece.
+
+For **centrally symmetric** fillers, the [six-hole proof](../Paper/Central-Fillers/holes.md) assumes positive separation between holes and from the frame. The [two-hole argument permitting contact](../Paper/Central-Fillers/touching.md) is a proposed extension awaiting independent verification. No step of the separated case uses this extension.
+
 ## Degrees of polynomials in the area shares
 
 Consider five similar nonrectangular convex target pieces and rectangular fillers tiling a rectangle. Divide each target area by the sum of the five target areas. How large a total degree must one allow for a polynomial with integer coefficients that evaluates to $1/2$ on the resulting ordered list?
@@ -97,6 +101,8 @@ Consider five similar nonrectangular convex target pieces and rectangular filler
 * If the polynomial may depend on the tiling, the worst case is degree **8** ([T230034](../Results/Topics/G0074.md#t230034), [T230058](../Results/Topics/G0074.md#t230058)).
 * If one polynomial must work on **every** realizable ordered list, the minimum is **2888** ([T130323](../Results/Topics/G0022.md#t130323), [T230058](../Results/Topics/G0074.md#t230058)). The upper bound uses the contact enumeration in [D130160](../Results/Topics/G0021.md#d130160).
 * For the larger arithmetic class of positive rational lists satisfying the sixteenth-root condition $E_{16}$, the upper bound is **2893** ([T130317](../Results/Topics/G0022.md#t130317)). The matching lower bound requires four dual certificates whose complete weight vectors have yet to be checked.
+
+The [area-polynomial paper](../Paper/Area-Polynomials/README.md) gives the geometric and arithmetic proofs for actual area lists. The [two verification programs](../Code/Area-Polynomials/README.md) separately reproduce the five-label contact calculation and the finite-ring coefficient tests. Neither calculation supplies the four dual certificates for the larger arithmetic class.
 
 For six similar nonrectangular convex quadrilaterals with opposite right angles tiling a square, the proposed cubic bounds for both $1/2$ and $1/4$ require 96 separate polynomial certificates, 32 for each of three templates ([T230175](../Results/Topics/G0076.md#t230175), [T230176](../Results/Topics/G0076.md#t230176)). A cubic example such as [T230151](../Results/Topics/G0076.md#t230151) settles its own instance. It does not verify all 96 certificates.
 

@@ -1,0 +1,137 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1360 966" width="1360" height="966" role="img" aria-labelledby="title desc">
+<title id="title">Five right-triangle tilings with unequal angular-difference tables</title>
+<desc id="desc">The central triangles are blue for one binomial path and gold for its reflected partner. Pale triangles complete three frames in half-turn pairs. Only the last example, at 270 degrees divided by 7, requires rectangular fillers. They are hatched.</desc>
+<defs>
+  <pattern id="hatch" width="10" height="10" patternUnits="userSpaceOnUse" patternTransform="rotate(38)"><rect width="10" height="10" fill="#fcf7ec"/><path d="M0 0 V10" stroke="#816a58" stroke-width="3"/></pattern>
+</defs>
+<rect width="1360" height="966" fill="#fff"/>
+<g fill="#203850" font-family="Cambria,Georgia,serif" font-size="29" text-anchor="middle">
+<text x="229" y="48">30°    ·    4 triangles</text>
+<g stroke="#264258" stroke-width="1.6" stroke-linejoin="round">
+  <polygon points="35,98.9911 35,323.003 423,98.9911" fill="#579ecd"/>
+  <polygon points="229,435.0089 35,323.003 423,98.9911" fill="#efb557"/>
+  <polygon points="35,435.0089 35,323.003 229,435.0089" fill="#efb557"/>
+  <polygon points="423,435.0089 229,435.0089 423,98.9911" fill="#efb557"/>
+  <rect x="35" y="98.9911" width="388" height="336.0179" stroke-width="2.8" fill="none"/>
+</g>
+<text x="723" y="48">22.5°    ·    23 triangles</text>
+<g stroke="#264258" stroke-width="1.6" stroke-linejoin="round">
+  <polygon points="619.6078,188.9248 557.1476,251.385 770.4,339.717" fill="#579ecd"/>
+  <polygon points="544.2117,220.1549 557.1476,251.385 619.6078,188.9248" fill="#579ecd"/>
+  <polygon points="695.0039,157.6947 619.6078,188.9248 770.4,339.717" fill="#579ecd"/>
+  <polygon points="544.2117,251.385 557.1476,251.385 544.2117,220.1549" fill="#579ecd"/>
+  <polygon points="544.2117,157.6947 544.2117,220.1549 695.0039,157.6947" fill="#579ecd"/>
+  <polygon points="770.4,157.6947 695.0039,157.6947 770.4,339.717" fill="#579ecd"/>
+  <polygon points="557.1476,339.717 557.1476,251.385 770.4,339.717" fill="#efb557"/>
+  <polygon points="557.1476,423.1505 486,423.1505 557.1476,251.385" fill="#e3eef2"/>
+  <polygon points="486,251.385 557.1476,251.385 486,423.1505" fill="#e3eef2"/>
+  <polygon points="758.5738,423.1505 557.1476,423.1505 758.5738,339.717" fill="#e3eef2"/>
+  <polygon points="557.1476,339.717 758.5738,339.717 557.1476,423.1505" fill="#e3eef2"/>
+  <polygon points="960,423.1505 758.5738,423.1505 960,339.717" fill="#e3eef2"/>
+  <polygon points="758.5738,339.717 960,339.717 758.5738,423.1505" fill="#e3eef2"/>
+  <polygon points="865.2,339.717 770.4,339.717 865.2,110.8495" fill="#e3eef2"/>
+  <polygon points="770.4,110.8495 865.2,110.8495 770.4,339.717" fill="#e3eef2"/>
+  <polygon points="960,339.717 865.2,339.717 960,110.8495" fill="#e3eef2"/>
+  <polygon points="865.2,110.8495 960,110.8495 865.2,339.717" fill="#e3eef2"/>
+  <polygon points="544.2117,251.385 486,251.385 544.2117,110.8495" fill="#e3eef2"/>
+  <polygon points="486,110.8495 544.2117,110.8495 486,251.385" fill="#e3eef2"/>
+  <polygon points="657.3058,157.6947 544.2117,157.6947 657.3058,110.8495" fill="#e3eef2"/>
+  <polygon points="544.2117,110.8495 657.3058,110.8495 544.2117,157.6947" fill="#e3eef2"/>
+  <polygon points="770.4,157.6947 657.3058,157.6947 770.4,110.8495" fill="#e3eef2"/>
+  <polygon points="657.3058,110.8495 770.4,110.8495 657.3058,157.6947" fill="#e3eef2"/>
+  <rect x="486" y="110.8495" width="474" height="312.3009" stroke-width="2.8" fill="none"/>
+</g>
+<text x="723" y="503">36°    ·    25 triangles</text>
+<g stroke="#264258" stroke-width="1.6" stroke-linejoin="round">
+  <polygon points="625.9631,637.6834 606.3856,697.9367 708.8946,664.6295" fill="#579ecd"/>
+  <polygon points="584.4973,667.81 606.3856,697.9367 625.9631,637.6834" fill="#579ecd"/>
+  <polygon points="667.4288,607.5567 625.9631,637.6834 708.8946,664.6295" fill="#579ecd"/>
+  <polygon points="584.4973,697.9367 606.3856,697.9367 584.4973,667.81" fill="#579ecd"/>
+  <polygon points="584.4973,607.5567 584.4973,667.81 667.4288,607.5567" fill="#579ecd"/>
+  <polygon points="708.8946,607.5567 667.4288,607.5567 708.8946,664.6295" fill="#579ecd"/>
+  <polygon points="657.6401,735.1753 606.3856,697.9367 708.8946,664.6295" fill="#efb557"/>
+  <polygon points="606.3856,735.1753 606.3856,697.9367 657.6401,735.1753" fill="#efb557"/>
+  <polygon points="708.8946,735.1753 657.6401,735.1753 708.8946,664.6295" fill="#efb557"/>
+  <polygon points="606.3856,863.6332 486,863.6332 606.3856,697.9367" fill="#e3eef2"/>
+  <polygon points="486,697.9367 606.3856,697.9367 486,863.6332" fill="#e3eef2"/>
+  <polygon points="783.1928,863.6332 606.3856,863.6332 783.1928,735.1753" fill="#e3eef2"/>
+  <polygon points="606.3856,735.1753 783.1928,735.1753 606.3856,863.6332" fill="#e3eef2"/>
+  <polygon points="960,863.6332 783.1928,863.6332 960,735.1753" fill="#e3eef2"/>
+  <polygon points="783.1928,735.1753 960,735.1753 783.1928,863.6332" fill="#e3eef2"/>
+  <polygon points="834.4473,735.1753 708.8946,735.1753 834.4473,562.3668" fill="#e3eef2"/>
+  <polygon points="708.8946,562.3668 834.4473,562.3668 708.8946,735.1753" fill="#e3eef2"/>
+  <polygon points="960,735.1753 834.4473,735.1753 960,562.3668" fill="#e3eef2"/>
+  <polygon points="834.4473,562.3668 960,562.3668 834.4473,735.1753" fill="#e3eef2"/>
+  <polygon points="584.4973,697.9367 486,697.9367 584.4973,562.3668" fill="#e3eef2"/>
+  <polygon points="486,562.3668 584.4973,562.3668 486,697.9367" fill="#e3eef2"/>
+  <polygon points="646.6959,607.5567 584.4973,607.5567 646.6959,562.3668" fill="#e3eef2"/>
+  <polygon points="584.4973,562.3668 646.6959,562.3668 584.4973,607.5567" fill="#e3eef2"/>
+  <polygon points="708.8946,607.5567 646.6959,607.5567 708.8946,562.3668" fill="#e3eef2"/>
+  <polygon points="646.6959,562.3668 708.8946,562.3668 646.6959,607.5567" fill="#e3eef2"/>
+  <rect x="486" y="562.3668" width="474" height="301.2664" stroke-width="2.8" fill="none"/>
+</g>
+<text x="1163" y="48">18°    ·    37 triangles</text>
+<g stroke="#264258" stroke-width="1.6" stroke-linejoin="round">
+  <polygon points="1249.7477,745.4111 1235.7552,749.9575 1263.7401,788.4755" fill="#579ecd"/>
+  <polygon points="1235.7552,745.4111 1235.7552,749.9575 1249.7477,745.4111" fill="#579ecd"/>
+  <polygon points="1263.7401,745.4111 1249.7477,745.4111 1263.7401,788.4755" fill="#579ecd"/>
+  <polygon points="1227.1074,761.8602 1235.7552,749.9575 1263.7401,788.4755" fill="#efb557"/>
+  <polygon points="1231.4313,748.5526 1235.7552,749.9575 1227.1074,761.8602" fill="#efb557"/>
+  <polygon points="1222.7834,775.1679 1227.1074,761.8602 1263.7401,788.4755" fill="#efb557"/>
+  <polygon points="1235.7552,748.5526 1235.7552,749.9575 1231.4313,748.5526" fill="#efb557"/>
+  <polygon points="1222.7834,748.5526 1231.4313,748.5526 1222.7834,775.1679" fill="#efb557"/>
+  <polygon points="1222.7834,788.4755 1222.7834,775.1679 1263.7401,788.4755" fill="#efb557"/>
+  <polygon points="1235.7552,78.3711 1018,78.3711 1235.7552,748.5526" fill="#e3eef2"/>
+  <polygon points="1018,748.5526 1235.7552,748.5526 1018,78.3711" fill="#e3eef2"/>
+  <polygon points="1308,78.3711 1235.7552,78.3711 1308,300.7177" fill="#e3eef2"/>
+  <polygon points="1235.7552,300.7177 1308,300.7177 1235.7552,78.3711" fill="#e3eef2"/>
+  <polygon points="1308,300.7177 1235.7552,300.7177 1308,523.0644" fill="#e3eef2"/>
+  <polygon points="1235.7552,523.0644 1308,523.0644 1235.7552,300.7177" fill="#e3eef2"/>
+  <polygon points="1308,523.0644 1235.7552,523.0644 1308,745.4111" fill="#e3eef2"/>
+  <polygon points="1235.7552,745.4111 1308,745.4111 1235.7552,523.0644" fill="#e3eef2"/>
+  <polygon points="1308,745.4111 1263.7401,745.4111 1308,881.6289" fill="#e3eef2"/>
+  <polygon points="1263.7401,881.6289 1308,881.6289 1263.7401,745.4111" fill="#e3eef2"/>
+  <polygon points="1222.7834,748.5526 1018,748.5526 1222.7834,815.0908" fill="#e3eef2"/>
+  <polygon points="1018,815.0908 1222.7834,815.0908 1018,748.5526" fill="#e3eef2"/>
+  <polygon points="1222.7834,815.0908 1018,815.0908 1222.7834,881.6289" fill="#e3eef2"/>
+  <polygon points="1018,881.6289 1222.7834,881.6289 1018,815.0908" fill="#e3eef2"/>
+  <polygon points="1263.7401,788.4755 1222.7834,788.4755 1263.7401,801.7831" fill="#e3eef2"/>
+  <polygon points="1222.7834,801.7831 1263.7401,801.7831 1222.7834,788.4755" fill="#e3eef2"/>
+  <polygon points="1263.7401,801.7831 1222.7834,801.7831 1263.7401,815.0908" fill="#e3eef2"/>
+  <polygon points="1222.7834,815.0908 1263.7401,815.0908 1222.7834,801.7831" fill="#e3eef2"/>
+  <polygon points="1263.7401,815.0908 1222.7834,815.0908 1263.7401,828.3984" fill="#e3eef2"/>
+  <polygon points="1222.7834,828.3984 1263.7401,828.3984 1222.7834,815.0908" fill="#e3eef2"/>
+  <polygon points="1263.7401,828.3984 1222.7834,828.3984 1263.7401,841.706" fill="#e3eef2"/>
+  <polygon points="1222.7834,841.706 1263.7401,841.706 1222.7834,828.3984" fill="#e3eef2"/>
+  <polygon points="1263.7401,841.706 1222.7834,841.706 1263.7401,855.0137" fill="#e3eef2"/>
+  <polygon points="1222.7834,855.0137 1263.7401,855.0137 1222.7834,841.706" fill="#e3eef2"/>
+  <polygon points="1263.7401,855.0137 1222.7834,855.0137 1263.7401,868.3213" fill="#e3eef2"/>
+  <polygon points="1222.7834,868.3213 1263.7401,868.3213 1222.7834,855.0137" fill="#e3eef2"/>
+  <polygon points="1263.7401,868.3213 1222.7834,868.3213 1263.7401,881.6289" fill="#e3eef2"/>
+  <polygon points="1222.7834,881.6289 1263.7401,881.6289 1222.7834,868.3213" fill="#e3eef2"/>
+  <rect x="1018" y="78.3711" width="290" height="803.2579" stroke-width="2.8" fill="none"/>
+</g>
+<text x="229" y="503">270°/7    ·    16 triangles + 2 fillers</text>
+<g stroke="#264258" stroke-width="1.6" stroke-linejoin="round">
+  <polygon points="148.9942,600.4344 119.5807,729.3032 310.5906,637.3177" fill="#579ecd"/>
+  <polygon points="68.196,664.8688 119.5807,729.3032 148.9942,600.4344" fill="#579ecd"/>
+  <polygon points="229.7924,536 148.9942,600.4344 310.5906,637.3177" fill="#579ecd"/>
+  <polygon points="68.196,729.3032 119.5807,729.3032 68.196,664.8688" fill="#579ecd"/>
+  <polygon points="68.196,536 68.196,664.8688 229.7924,536" fill="#579ecd"/>
+  <polygon points="310.5906,536 229.7924,536 310.5906,637.3177" fill="#579ecd"/>
+  <polygon points="238.6734,786.6552 119.5807,729.3032 310.5906,637.3177" fill="#efb557"/>
+  <polygon points="137.9197,809.6516 119.5807,729.3032 238.6734,786.6552" fill="#efb557"/>
+  <polygon points="339.4271,763.6589 238.6734,786.6552 310.5906,637.3177" fill="#efb557"/>
+  <polygon points="87.5429,769.4774 119.5807,729.3032 137.9197,809.6516" fill="#efb557"/>
+  <polygon points="238.6734,890 137.9197,809.6516 339.4271,763.6589" fill="#efb557"/>
+  <polygon points="389.804,700.4883 339.4271,763.6589 310.5906,637.3177" fill="#efb557"/>
+  <polygon points="87.5429,729.3032 119.5807,729.3032 87.5429,769.4774" fill="#efb557"/>
+  <polygon points="87.5429,890 87.5429,769.4774 238.6734,890" fill="#efb557"/>
+  <polygon points="389.804,890 238.6734,890 389.804,700.4883" fill="#efb557"/>
+  <polygon points="389.804,637.3177 389.804,700.4883 310.5906,637.3177" fill="#efb557"/>
+  <polygon points="68.196,890 87.5429,890 87.5429,729.3032 68.196,729.3032" fill="url(#hatch)"/>
+  <polygon points="310.5906,637.3177 389.804,637.3177 389.804,536 310.5906,536" fill="url(#hatch)"/>
+  <rect x="68.196" y="536" width="321.608" height="354" stroke-width="2.8" fill="none"/>
+</g>
+</g>
+</svg>

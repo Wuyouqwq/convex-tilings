@@ -2,6 +2,12 @@
 
 These papers address three different kinds of input. A **share** is the area of a tile divided by the area of the entire frame. An **area ratio list** specifies only the relative areas of the designated tiles. A **common angle sequence** matches corners in cyclic order, allowing reversal and independent side lengths.
 
+## From the frame to the shape
+
+[The shape field is a linear span](Shape-Fields.md) treats arbitrary convex polygonal frames tiled by similar convex polygons. The extension degree is the linear rank of the scales. For a rectangle, [how many independent areas can there be?](Dimension.md) Combining the field identity with the angle equations yields a sharp two-parameter bound from five pieces on, with the frame ratio allowed to vary.
+
+For a different use of area data, [integer polynomials in the areas](../../Paper/Area-Polynomials/README.md) distinguishes choosing one formula per list of shares from choosing the same formula for every tiling.
+
 ## Similar rectangles, with no fillers
 
 | Question | Result and proof |

@@ -28,3 +28,7 @@ The [exact checks](../../Code/Square-Tilings/README.md) reproduce the finite exa
 For the history of the odd dissection problem see [references on rectangle tilings](../Odd-Congruent-Tilings/references.md). The corner argument in the first section is a form of the divisibility argument for rectangles discussed by S. Wagon. A related manuscript on [parallelograms and reconstruction from centroids](https://github.com/ABCDEFGCoder/Odd-Convex-Tilings-of-Parallelograms-and-Centroid-Reconstruction/blob/f0b77c4/Geometry.tex) treats the reconstruction question as well. The proofs here are given directly, without any claim of priority.
 
 For a fixed rectangle, [orientation counts](../../Proofs/Tiling-Spectra/Rectangles.md) determine which numbers of horizontal tiles can occur. In that question the count is prescribed. A square turn need not preserve it.
+
+## Losing points and forbidding seams
+
+[Errors and erasures](Errors.md) gives the exact threshold for unknown nonstrip tilings at odd composite counts. In a different direction, [through seams and four-way junctions](Seams.md) can first be avoided together at 75 pieces among odd counts greater than one. See [the enumeration](../../Code/Square-Tilings/README.md) for all five symmetry classes.

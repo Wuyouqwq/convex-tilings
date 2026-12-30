@@ -61,3 +61,7 @@ Here the outer rectangle may depend on the tile and the number of copies. The fo
 Repeat the indicated rectangular units in a row to reach twelve pieces in every case. An equal-arm tile has only orders divisible by four, and the Reid tile admits neither four nor eight. This proves minimality. $\square$
 
 These variable-frame conclusions leave open the general problem of recognizing which proper right trapezoids tile a **square** as the order varies. The finite decision procedure in Chapter 3 takes the order as input.
+
+## Two changes of frame
+
+Fix [the sixty-degree kite](kite.md) and let the convex frame vary. All possible frames can be listed, including the exceptional ones outside the triangular grid family. Alternatively, fix only the number of frame sides. For [any convex triangle or quadrilateral](../../Proofs/Polygon-Constraints/All-Quadrilaterals.md), the full argument excluding a congruent convex pentagon now applies without a parallel-side hypothesis.

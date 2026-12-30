@@ -24,12 +24,23 @@ In the last two rows, $p_i$ is the fraction of the frame covered by tile $i$. Th
 
 For rational shares the last statement forces an even denominator in lowest terms, whether the number of tiles is odd or even. For a **rectangle** tiled by similar nonrectangles the sharp bound changes to $1/2$, or $3/4$ if the aspect ratio belongs to $\mathbb Q(\sqrt2)$. See [rectangular frames](Paper/Dyadic-Areas/rectangular-frames.md).
 
+### Four more questions
+
+| Question | Result |
+|---|---|
+| [How much do reflections change the area gap?](Paper/Filled-Area-Gaps/README.md) | Put an odd number $N$ of similar convex nonrectangles in a square and fill the rest with rectangles. For the ratio $R$ of largest to smallest target area, the infimum of $R-1$ has order $N^{-2}$ for direct similarities and $N^{-4}$ if reflections are allowed. |
+| [When do several centrally symmetric fillers preserve rigidity?](Paper/Central-Fillers/README.md) | Restrict the angles of the odd family of congruent targets to multiples of $90^\circ/q$. Rigidity holds for every such tiling exactly when the odd part of $q$ is at most seven. The first failure is at nine. |
+| [Why does the degree jump from 8 to 2888?](Paper/Area-Polynomials/README.md) | For five similar convex nonrectangles and rectangular fillers, normalize by the total area of the five. Express $1/2$ as an integer polynomial in their shares. Choosing a polynomial for each list costs degree eight in the worst case. One formula for every list requires degree 2888. |
+| [How many pairs of rectangles can be merged?](Paper/Rectangle-Pairing/README.md) | At each fixed aspect ratio except $2:1$, a positive fraction of congruent rectangles can be paired into mutually congruent rectangles. For dominoes in an $L\times L$ square, the minimum over tilings of the maximum number of such disjoint pairs is $\Theta(L\log L)$. |
+
 ### Further results
 
 - **Which shapes tile a square?** Up to similarity the [closure of the prototile space](Paper/Odd-Congruent-Tilings/closure.md) consists of a sphere, an arc attached at two points and an isolated quadrilateral. That last tile, due to Reid, [first tiles a square in 126 copies](Paper/Odd-Congruent-Tilings/reid.md).
 - **Why twelve?** Allow the parallelogram to depend on the tile. Every convex shape that tiles some parallelogram can do so in exactly twelve copies. Twelve is the least common order. The [classification](Paper/Odd-Congruent-Tilings/oblique-frames.md) uses a [pentagon exclusion](Paper/Odd-Congruent-Tilings/oblique-pentagons.md) and [finite checks](Code/Oblique-Frames/README.md).
 - **Odd area and the triple angle.** Count designated similar pieces by their integer areas and allow additional pieces. Even a [pentagon cut from a regular hexagon](Paper/Odd-Area/triple-angle.md) can be allowed on its own. For a hexagon of fixed size, [just one tile works for both four and six copies](Paper/Odd-Area/hexagon.md). Compare [one centrally symmetric filler](Paper/Odd-Area/One-Filler.md), [four triangular holes](Paper/Odd-Area/triangular-holes.md) and [the other odd multipliers](Proofs/Polygon-Constraints/Odd-Multipliers.md).
 - **Two sizes.** For ratios $1:2$, $1:3$ and $1:5$, the [possible multiplicities](Paper/Area-Gaps/two-sizes.md) can be determined exactly. For isosceles right triangles the equality orders in the [sharp area bound](Paper/Area-Gaps/pell.md) are $3,17,99,577,\ldots$. A Pell equation explains the sequence. The case of a [fixed right triangle](Paper/Area-Gaps/refinements.md) leads to different asymptotic questions.
+- **Two counting problems with fillers.** In a square with equilateral fillers and blue $15^\circ,15^\circ,150^\circ$ triangles, [the next odd count after five is seventeen](Paper/Odd-Area/Blue-Triangles.md). With one regular hexagon and five similar nonrectangles in a rectangle there are [just seven drawings](Paper/Odd-Area/hexagon-counts.md).
+- **Three extensions of the main papers.** [Excluding pentagons in arbitrary convex quadrilaterals](Proofs/Polygon-Constraints/All-Quadrilaterals.md), [the exact lower limit off the Pell counts](Paper/Area-Gaps/beyond-pell.md), and [the possible degrees for two linear scales in an oblique frame](Paper/Dyadic-Areas/two-scales.md).
 
 ### Can you recover the seams?
 
@@ -39,9 +50,11 @@ Each tiling has 27 centers. Knowing **where the centers are** recovers the entir
 
 [Reconstruction](Paper/Odd-Squares/Centers.md) · [The two distance lists](Paper/Odd-Squares/Distances.md) · [Why 27 is first](Paper/Odd-Squares/Grids.md) · [Why 135 is different](Paper/Odd-Squares/Turns.md)
 
+With [missing or misplaced centers](Paper/Odd-Squares/Errors.md), the smallest prime factor of the tile count determines how much information can be lost. A different threshold arises when we forbid both through seams and four-way junctions. The [least odd count greater than one is 75](Paper/Odd-Squares/Seams.md).
+
 ### Reading and verification
 
-[Five papers](Paper/README.md) give extended proofs. [Seven groups of shorter arguments](Proofs/README.md) cover individual questions. The [catalogue](Results/README.md) has 14 overlapping subject guides and 308 topics. It records 7,118 statements and examples, 4,130 proof ideas and intermediate steps, and 377 questions and verification tasks. Some questions have answers. A catalogue entry may state a conditional result or describe a calculation whose certificates still need checking.
+[Nine papers](Paper/README.md) give extended proofs. [Seven groups of proofs](Proofs/README.md) cover individual questions. The [catalogue](Results/README.md) has 14 overlapping subject guides and 308 topics. It records 7,118 statements and examples, 4,130 proof ideas and intermediate steps, and 377 questions and verification tasks. Some questions have answers. A catalogue entry may state a conditional result or describe a calculation whose certificates still need checking.
 
 The [programs](Code/README.md) reproduce specific constructions and exclusions, including [shorter checks for the dyadic bound](Paper/Dyadic-Areas/reductions.md). The [scope notes and corrections](Guide/Scope-and-corrections.md) identify outstanding dependencies. These are research manuscripts. The longer arguments have not all been checked independently. AI tools assisted in the research, preparation of the English text and verification code.
 
@@ -67,12 +80,23 @@ For prior and related work see the [references](Paper/Odd-Congruent-Tilings/refe
 
 最后一条对块数没有奇偶限制。特别地，如果各块面积比例都是有理数，至少有一个最简分母是偶数。若改用矩形外框，砖为相似的非矩形凸块，则锐界降到 $1/2$。框比属于 $\mathbb Q(\sqrt2)$ 时，包括正方形在内，锐界为 $3/4$。见[矩形情形](Paper/Dyadic-Areas/rectangular-frames.md)。
 
+### 另外四个问题
+
+| 问题 | 结论 |
+|---|---|
+| [允许翻面，面积能接近多少？](Paper/Filled-Area-Gaps/README.md) | 正方形里放奇数 $N$ 块相似的非矩形凸砖，空余处用矩形补齐。记目标砖的最大与最小面积之比为 $R$。只允许保向相似时，$R-1$ 的下确界为 $\Theta(N^{-2})$。允许翻面后降到 $\Theta(N^{-4})$。 |
+| [多枚中心对称补片何时仍有刚性？](Paper/Central-Fillers/README.md) | 限制奇数块全等凸砖的角均为 $90^\circ/q$ 的整数倍。对任意中心对称凸补片都能保证全图为框向矩形，当且仅当 $q$ 的奇部不超过七。九是第一个例外。 |
+| [次数为何从 8 跳到 2888？](Paper/Area-Polynomials/README.md) | 五块相似非矩形凸砖与矩形补片铺满矩形。用五块砖各自占五砖总面积的份额，以整系数多项式表示 $1/2$。逐图选公式，最坏只需八次。要用同一公式覆盖所有图，最低为 2888 次。 |
+| [全等矩形能配出多少对？](Paper/Rectangle-Pairing/README.md) | 选互不重复的砖对，每对合成矩形，各对合成的矩形全等。固定砖的长短比，除 $2:1$ 外总能配出正比例。用 $2\times1$ 骨牌铺边长 $L$ 的正方形，最坏铺法下能配出的最多对数为 $\Theta(L\log L)$。 |
+
 ### 从主问题往下读
 
 - **什么形状能铺正方形？** 按相似归类，所有可铺原型的[闭包](Paper/Odd-Congruent-Tilings/closure.md)由一个球面、一条两端接在球面上的弧和一个孤立点组成。孤立点是 Reid 四边形，它铺正方形[最少需要 126 块](Paper/Odd-Congruent-Tilings/reid.md)。
 - **为什么是十二块？** 凡是能全等铺成某个平行四边形的凸块，都能用十二块铺成某个平行四边形。允许每种砖另选外框，十二是最小的统一块数。见[四边形分类与一般凸块推论](Paper/Odd-Congruent-Tilings/oblique-frames.md)、[斜框五边形排除](Paper/Odd-Congruent-Tilings/oblique-pentagons.md)和[复算程序](Code/Oblique-Frames/README.md)。
 - **奇数面积与三倍角。** 只要求指定相似砖的整数面积之和为奇数，还可以允许额外的补片。把正六边形分成三个全等五边形，[单取其中一枚](Paper/Odd-Area/triple-angle.md)也能作补片。给定一个完整的正六边形，[能分别用四块和六块补成矩形的砖只有一种](Paper/Odd-Area/hexagon.md)。另见[单枚中心对称补片](Paper/Odd-Area/One-Filler.md)、[四个正三角形内孔](Paper/Odd-Area/triangular-holes.md)和[其余奇数倍角](Proofs/Polygon-Constraints/Odd-Multipliers.md)。
 - **两种大小。** 面积比为 $1:2$、$1:3$ 或 $1:5$ 时，可以[完整刻画两种砖各能取多少块](Paper/Area-Gaps/two-sizes.md)。换成等腰直角三角形，[锐界的等号块数](Paper/Area-Gaps/pell.md)依次为 $3,17,99,577,\ldots$，由佩尔方程给出。另见[固定直角三角形后的估计](Paper/Area-Gaps/refinements.md)。
+- **补片的两个计数问题。** 正三角形作补片时，[五块蓝砖之后的下一个奇数是十七](Paper/Odd-Area/Blue-Triangles.md)。改为一枚正六边形，允许自选相似砖形状，[五砖只有七幅图](Paper/Odd-Area/hexagon-counts.md)。
+- **原问题的三个延伸。** [任意凸三角形或四边形外框的五边砖排除](Proofs/Polygon-Constraints/All-Quadrilaterals.md)、[佩尔取等数以外的精确下极限](Paper/Area-Gaps/beyond-pell.md)、[斜平行四边形内两种线尺度的次数限制](Paper/Dyadic-Areas/two-scales.md)。
 
 ### 擦掉接缝，还能复原吗？
 
@@ -82,9 +106,11 @@ For prior and related work see the [references](Paper/Odd-Congruent-Tilings/refe
 
 [重心复原](Paper/Odd-Squares/Centers.md) · [等距多重集](Paper/Odd-Squares/Distances.md) · [为何首次非网格是 27 块](Paper/Odd-Squares/Grids.md) · [为何到 135 块才可能转不回去](Paper/Odd-Squares/Turns.md)
 
+丢失或错放重心时，[唯一复原的锐界](Paper/Odd-Squares/Errors.md)由块数的最小素因子决定。另一道问题要求同时避开贯缝和十字点，奇数块大于一时[最少需要 75 块](Paper/Odd-Squares/Seams.md)。
+
 ### 查阅与复算
 
-英文正文分为[五篇长文](Paper/README.md)和[七组专题证明](Proofs/README.md)。[成果总表](Results/README.md)按十四个方向组织 308 个专题，共收录 7,118 条陈述与例子、4,130 条证明思路与中间步骤、377 个研究或核验问题。表中包含条件结论、计算记录和已有答案的问题。
+英文正文分为[九篇长文](Paper/README.md)和[七组专题证明](Proofs/README.md)。[成果总表](Results/README.md)按十四个方向组织 308 个专题，共收录 7,118 条陈述与例子、4,130 条证明思路与中间步骤、377 个研究或核验问题。表中包含条件结论、计算记录和已有答案的问题。
 
 [程序与复算说明](Code/README.md)列出各项计算的范围，包括[二进面积界的缩短计算](Paper/Dyadic-Areas/reductions.md)。[勘误与适用范围](Guide/Scope-and-corrections.md)说明哪些结论仍需补证或复核。这些研究稿中的长证明尚未全部独立通核。研究、英文整理与核验程序的编写使用了 AI 工具。
 

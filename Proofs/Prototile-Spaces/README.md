@@ -21,3 +21,7 @@ All tilings here use finitely many congruent compact convex tiles with disjoint 
 ## Dependence on the shape classification
 
 The section criterion is intrinsic to the indicated ordinary arcs. The graph argument identifies the complete moving part whenever only finitely many shapes lie outside the two arc families. For squares this is the [fixed-order theorem](../../Paper/Odd-Congruent-Tilings/square-space.md). For arbitrary rectangular frames this finiteness is an additional input when passing from the indicated families to all convex tilings. The explicit changes of cuts, loop constructions, and arithmetic realization of normalized arc limits can also be read on their own.
+
+## Distances in the labelled space
+
+[Shortest motions](Shortest-Motions.md) compares the cost of exchanging two labels with the diameter after labels are forgotten. It gives two candidate lengths in a square and an exact minimum in a rectangular family.

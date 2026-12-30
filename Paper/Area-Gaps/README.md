@@ -26,3 +26,9 @@ For $N=2m+1$ the first obstruction is $R-1\ge 1/m^2$. Equality occurs for three 
 | [Supplement. Two prescribed areas](two-sizes.md) | For area ratios $1:2$, $1:3$ and $1:5$, exactly which pairs of multiplicities occur when the rectangle and the tile shape are free? |
 
 For the construction alone, start with [Part 9](08-diameter.md). For the stronger valuation theorem specific to oblique frames, see [Dyadic Areas](../Dyadic-Areas/00-theorem.md).
+
+## Three refinements
+
+* [Beyond the Pell counts](beyond-pell.md) determines the exact lower limit $4\sqrt2$ of the scaled excess for isosceles right triangles in squares, and exhibits another subsequence along which that excess tends to infinity.
+* [Four orientations](four-orientations.md) force an inverse-linear gap for triangles in any parallelogram. A half-turn counts as a change of orientation.
+* [Rectangles with fillers](../Filled-Area-Gaps/README.md) have different optimal orders with and without reflections. The ratio uses only the designated tiles. The whole rectangle need no longer be covered by those tiles alone.

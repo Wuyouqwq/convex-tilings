@@ -44,3 +44,7 @@ For a [rectangle tiled by similar nonrectangles](rectangular-frames.md) the lowe
 [Appendix A](A-hand-angle-reduction.md) replaces the integer slice enumeration in §4 of Chapter 1. [Appendix B](B-hand-acute-lemmas.md) proves three local lemmas for the acute case by hand. These two appendices alone leave other finite checks in this route. The [full hand proof](Hand/README.md) replaces those steps as well.
 
 For two exact degree laws on individual ten-tile lists, see [One quadrilateral, two frames](../../Proofs/Area-Refinements/Area-Contrasts.md).
+
+## Further arithmetic restrictions
+
+With [exactly two linear scales](two-scales.md) and at least one odd multiplicity, the ratio has degree at most two over $\mathbb Q(\sqrt2)$. Its absolute degree is 1, 2 or 4. Existence in degree four at odd total count remains open. For a different use of the valuation bound see [polynomials in all the area shares](../Area-Polynomials/03b-parallelograms.md).

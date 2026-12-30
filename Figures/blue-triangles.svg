@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 246">
+<title>Five or eight congruent blue triangles in a square, and nine in a strip</title>
+<rect width="980" height="246" fill="#fcfbf7"/>
+<polygon points="16.0000,196.0000 16.0000,16.0000 40.1154,106.0000" fill="#6faad7" stroke="#153554" stroke-width="1.45" stroke-linejoin="round"/>
+<polygon points="196.0000,196.0000 196.0000,16.0000 171.8846,106.0000" fill="#6faad7" stroke="#153554" stroke-width="1.45" stroke-linejoin="round"/>
+<polygon points="196.0000,196.0000 171.8846,106.0000 106.0000,40.1154" fill="#6faad7" stroke="#153554" stroke-width="1.45" stroke-linejoin="round"/>
+<polygon points="16.0000,16.0000 196.0000,16.0000 106.0000,40.1154" fill="#6faad7" stroke="#153554" stroke-width="1.45" stroke-linejoin="round"/>
+<polygon points="16.0000,196.0000 40.1154,106.0000 106.0000,40.1154" fill="#6faad7" stroke="#153554" stroke-width="1.45" stroke-linejoin="round"/>
+<polygon points="16.0000,16.0000 40.1154,106.0000 106.0000,40.1154" fill="#ffdf85" stroke="#153554" stroke-width="1.45" stroke-linejoin="round"/>
+<polygon points="196.0000,16.0000 171.8846,106.0000 106.0000,40.1154" fill="#ffdf85" stroke="#153554" stroke-width="1.45" stroke-linejoin="round"/>
+<polygon points="16.0000,196.0000 196.0000,196.0000 106.0000,40.1154" fill="#ffdf85" stroke="#153554" stroke-width="1.45" stroke-linejoin="round"/>
+<text x="106" y="226" font-family="serif" font-size="18" text-anchor="middle" fill="#153554">5 blue</text>
+<polygon points="220.0000,196.0000 220.0000,16.0000 244.1154,106.0000" fill="#6faad7" stroke="#153554" stroke-width="1.45" stroke-linejoin="round"/>
+<polygon points="400.0000,196.0000 400.0000,16.0000 375.8846,106.0000" fill="#6faad7" stroke="#153554" stroke-width="1.45" stroke-linejoin="round"/>
+<polygon points="400.0000,196.0000 375.8846,106.0000 310.0000,40.1154" fill="#6faad7" stroke="#153554" stroke-width="1.45" stroke-linejoin="round"/>
+<polygon points="220.0000,16.0000 400.0000,16.0000 310.0000,40.1154" fill="#6faad7" stroke="#153554" stroke-width="1.45" stroke-linejoin="round"/>
+<polygon points="220.0000,196.0000 310.0000,171.8846 400.0000,196.0000" fill="#6faad7" stroke="#153554" stroke-width="1.45" stroke-linejoin="round"/>
+<polygon points="244.1154,106.0000 310.0000,171.8846 400.0000,196.0000" fill="#6faad7" stroke="#153554" stroke-width="1.45" stroke-linejoin="round"/>
+<polygon points="310.0000,40.1154 334.1154,130.1154 400.0000,196.0000" fill="#6faad7" stroke="#153554" stroke-width="1.45" stroke-linejoin="round"/>
+<polygon points="244.1154,106.0000 334.1154,130.1154 400.0000,196.0000" fill="#6faad7" stroke="#153554" stroke-width="1.45" stroke-linejoin="round"/>
+<polygon points="220.0000,16.0000 244.1154,106.0000 310.0000,40.1154" fill="#ffdf85" stroke="#153554" stroke-width="1.45" stroke-linejoin="round"/>
+<polygon points="400.0000,16.0000 375.8846,106.0000 310.0000,40.1154" fill="#ffdf85" stroke="#153554" stroke-width="1.45" stroke-linejoin="round"/>
+<polygon points="220.0000,196.0000 310.0000,171.8846 244.1154,106.0000" fill="#ffdf85" stroke="#153554" stroke-width="1.45" stroke-linejoin="round"/>
+<polygon points="310.0000,40.1154 334.1154,130.1154 244.1154,106.0000" fill="#ffdf85" stroke="#153554" stroke-width="1.45" stroke-linejoin="round"/>
+<text x="310" y="226" font-family="serif" font-size="18" text-anchor="middle" fill="#153554">8 blue</text>
+<polygon points="424.0000,196.0000 424.0000,16.0000 448.1154,106.0000" fill="#6faad7" stroke="#153554" stroke-width="1.45" stroke-linejoin="round"/>
+<polygon points="964.0000,196.0000 964.0000,16.0000 939.8846,106.0000" fill="#6faad7" stroke="#153554" stroke-width="1.45" stroke-linejoin="round"/>
+<polygon points="964.0000,196.0000 939.8846,106.0000 874.0000,40.1154" fill="#6faad7" stroke="#153554" stroke-width="1.45" stroke-linejoin="round"/>
+<polygon points="424.0000,16.0000 604.0000,16.0000 514.0000,40.1154" fill="#6faad7" stroke="#153554" stroke-width="1.45" stroke-linejoin="round"/>
+<polygon points="604.0000,16.0000 784.0000,16.0000 694.0000,40.1154" fill="#6faad7" stroke="#153554" stroke-width="1.45" stroke-linejoin="round"/>
+<polygon points="514.0000,40.1154 694.0000,40.1154 604.0000,16.0000" fill="#6faad7" stroke="#153554" stroke-width="1.45" stroke-linejoin="round"/>
+<polygon points="784.0000,16.0000 964.0000,16.0000 874.0000,40.1154" fill="#6faad7" stroke="#153554" stroke-width="1.45" stroke-linejoin="round"/>
+<polygon points="694.0000,40.1154 874.0000,40.1154 784.0000,16.0000" fill="#6faad7" stroke="#153554" stroke-width="1.45" stroke-linejoin="round"/>
+<polygon points="424.0000,196.0000 448.1154,106.0000 514.0000,40.1154" fill="#6faad7" stroke="#153554" stroke-width="1.45" stroke-linejoin="round"/>
+<polygon points="424.0000,16.0000 448.1154,106.0000 514.0000,40.1154" fill="#ffdf85" stroke="#153554" stroke-width="1.45" stroke-linejoin="round"/>
+<polygon points="964.0000,16.0000 939.8846,106.0000 874.0000,40.1154" fill="#ffdf85" stroke="#153554" stroke-width="1.45" stroke-linejoin="round"/>
+<polygon points="514.0000,40.1154 694.0000,40.1154 604.0000,196.0000" fill="#ffdf85" stroke="#153554" stroke-width="1.45" stroke-linejoin="round"/>
+<polygon points="604.0000,196.0000 784.0000,196.0000 694.0000,40.1154" fill="#ffdf85" stroke="#153554" stroke-width="1.45" stroke-linejoin="round"/>
+<polygon points="694.0000,40.1154 874.0000,40.1154 784.0000,196.0000" fill="#ffdf85" stroke="#153554" stroke-width="1.45" stroke-linejoin="round"/>
+<polygon points="784.0000,196.0000 964.0000,196.0000 874.0000,40.1154" fill="#ffdf85" stroke="#153554" stroke-width="1.45" stroke-linejoin="round"/>
+<polygon points="424.0000,196.0000 604.0000,196.0000 514.0000,40.1154" fill="#ffdf85" stroke="#153554" stroke-width="1.45" stroke-linejoin="round"/>
+<text x="694" y="226" font-family="serif" font-size="18" text-anchor="middle" fill="#153554">9 blue</text>
+</svg>

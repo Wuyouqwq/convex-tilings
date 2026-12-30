@@ -8,3 +8,8 @@ Run `python -B figures.py` with Python 3.10 or later. The script regenerates thr
 ## Four and six copies around a regular hexagon
 
 Run `python -B hexagon.py` to draw [the repeatable strip](../../Paper/Odd-Area/hexagon.md). Computation in $\mathbb Q(\sqrt3)$ checks the four- and six-piece constructions. The code compares squared distances and triangle areas, subdivides edges at junctions and cancels the two oriented boundaries. Only the final conversion to drawing coordinates uses floating point.
+
+## Two illustrations with several panels
+
+* `python -B blue_triangles.py` draws [the five-, eight- and nine-blue examples](../../Figures/blue-triangles.svg). It checks side lengths, containment, area and pairwise separation numerically. The [proof](../../Paper/Odd-Area/Blue-Triangles.md) uses the exact angles.
+* `python -B hexagon_counts.py` draws [all seven completions by five similar triangles](../../Figures/hexagon-counts.svg). It works with rational pairs $(x,y)$ representing $(x,\sqrt3\,y)$ and checks the triangle shapes, areas, containment and separation by exact arithmetic. The [classification](../../Paper/Odd-Area/hexagon-counts.md) explains why the list is exhaustive.

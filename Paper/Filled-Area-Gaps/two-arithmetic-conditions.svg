@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="635" viewBox="0 0 1200 635" role="img" aria-labelledby="title desc">
+<title id="title">Two five-tile examples with different arithmetic hypotheses</title>
+<desc id="desc">The left square has three gold triangles of scale four and two blue of scale five. The right square has three gold quadrilaterals of area eight and two blue of area nine. In both, pale rectangles fill the complement.</desc>
+<rect width="1200" height="635" fill="#fff"/>
+<text x="300" y="39" font-family="Cambria,Georgia,serif" font-size="32" text-anchor="middle" fill="#203850">Linear scales 4 and 5</text>
+<g fill="#f0f5f7" stroke="#94aeba" stroke-width="1.4" stroke-linejoin="round">
+  <polygon points="368.75,560 575,285 355,120 148.75,395"/>
+  <polygon points="25,615 575,615 575,560 25,560"/>
+  <polygon points="25,340 190,340 190,120 25,120"/>
+  <polygon points="25,120 575,120 575,65 25,65"/>
+</g>
+<g stroke="#223f55" stroke-width="2.5" stroke-linejoin="round">
+  <polygon points="25,560 25,340 190,340" fill="#f3bd62"/>
+  <polygon points="190,340 190,120 355,120" fill="#f3bd62"/>
+  <polygon points="355,120 575,120 575,285" fill="#f3bd62"/>
+  <polygon points="575,285 575,560 368.75,560" fill="#68abce"/>
+  <polygon points="368.75,560 148.75,395 25,560" fill="#68abce"/>
+</g>
+<rect x="25" y="65" width="550" height="550" fill="none" stroke="#203850" stroke-width="3.5"/>
+<text x="900" y="39" font-family="Cambria,Georgia,serif" font-size="32" text-anchor="middle" fill="#203850">Areas 8 and 9</text>
+<g fill="#f0f5f7" stroke="#94aeba" stroke-width="1.4" stroke-linejoin="round">
+  <polygon points="661.49376,340 837.70125,516.20748 1050.40249,303.50624 874.19501,127.29875"/>
+  <polygon points="625,615 1175,615 1175,552.70125 625,552.70125"/>
+  <polygon points="1120.25935,552.70125 1175,552.70125 1175,497.9606 1120.25935,497.9606"/>
+  <polygon points="625,127.29875 1175,127.29875 1175,65 625,65"/>
+</g>
+<g stroke="#223f55" stroke-width="2.5" stroke-linejoin="round">
+  <polygon points="1175,178.90873 988.10374,365.80499 1120.25935,497.9606 1175,497.9606" fill="#68abce"/>
+  <polygon points="1120.25935,497.9606 988.10374,365.80499 801.20748,552.70125 1120.25935,552.70125" fill="#68abce"/>
+  <polygon points="801.20748,552.70125 837.70125,516.20748 625,303.50624 625,552.70125" fill="#f3bd62"/>
+  <polygon points="625,303.50624 661.49376,340 874.19501,127.29875 625,127.29875" fill="#f3bd62"/>
+  <polygon points="874.19501,127.29875 1050.40249,303.50624 1175,178.90873 1175,127.29875" fill="#f3bd62"/>
+</g>
+<g fill="none" stroke="#284d64" stroke-dasharray="7 5" stroke-width="2">
+  <polyline points="1175,178.90873 1120.25935,497.9606"/>
+  <polyline points="1120.25935,497.9606 801.20748,552.70125"/>
+  <polyline points="801.20748,552.70125 625,303.50624"/>
+  <polyline points="625,303.50624 874.19501,127.29875"/>
+  <polyline points="874.19501,127.29875 1175,178.90873"/>
+</g>
+<rect x="625" y="65" width="550" height="550" fill="none" stroke="#203850" stroke-width="3.5"/>
+</svg>
